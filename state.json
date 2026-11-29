@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-11-28T18:13:51+00:00",
-  "last_success_at": "2026-11-28T18:13:51+00:00",
+  "last_check_at": "2026-11-29T03:55:41+00:00",
+  "last_success_at": "2026-11-29T03:55:41+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-11-28T10:11:43+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-11-28T10:11:43+00:00"
   },
   "stats": {
-    "runs": 62,
+    "runs": 63,
     "digests": 1,
     "alerts": 17,
     "failures": 0
@@ -355,18 +355,19 @@
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MRlFZbm1HenZfX3JON21faFpJblVtdktqZEowd1VaZVZvaVlabUhPMFpkOFliLVdFZ093UG5mblJJSGI4aDc2NnhPcVRkNy1GZk9nTGhZY0RwVk9VUjVrUDFB?oc=5": "2026-11-28T10:11:43+00:00",
     "https://blog.naver.com/smiles207/224495780597": "2026-11-28T10:11:43+00:00",
     "https://blog.naver.com/inhea2327/224496475247": "2026-11-28T18:13:51+00:00",
-    "https://blog.naver.com/say11026/224496262051": "2026-11-28T18:13:51+00:00"
+    "https://blog.naver.com/say11026/224496262051": "2026-11-28T18:13:51+00:00",
+    "https://blog.naver.com/xien201/224472249716": "2026-11-29T03:55:41+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
       "세종문화회관 공연 뮤지컬 해밀턴 부산 서울 티켓팅 예매 일정",
       "2026 해밀턴 내한공연 부산·서울 예매 시작! 캐스팅·티켓 가격·프리뷰 할인·주차 총정리",
-      "뮤지컬 《 해밀턴 》 첫 내한공연｜11월 26일 티켓팅 ·서울 부산 일정·좌석 가격·캐스팅 정리",
-      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "“티켓 구하기 가장 힘든” 뮤지컬 ‘해밀턴’ 부산·서울 공연, 11월 11일 프리미어 티켓 오픈 - ER 이코노믹리뷰"
+      "오늘(11/26) 티켓 오픈 ! 뮤지컬 〈 해밀턴 〉 내한공연 서울 1차·부산 프리뷰 예매처·가격·스페셜 티....",
+      "뮤지컬 해밀턴 내한 서울 1차 티켓오픈 오늘 오후 2시 | 11/26(목) 세종문화회관 가격·회차·예매처",
+      "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈, 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ...."
     ],
-    "checked_at": "2026-11-28T18:13:51.820408+00:00"
+    "checked_at": "2026-11-29T03:55:41.340741+00:00"
   },
   "consecutive_failures": 0
 }
