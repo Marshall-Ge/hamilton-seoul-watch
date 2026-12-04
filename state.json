@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-03T16:28:05+00:00",
-  "last_success_at": "2026-12-03T16:28:05+00:00",
+  "last_check_at": "2026-12-04T08:58:14+00:00",
+  "last_success_at": "2026-12-04T08:58:14+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-03T16:28:05+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-12-03T16:28:05+00:00"
   },
   "stats": {
-    "runs": 70,
+    "runs": 71,
     "digests": 1,
     "alerts": 21,
     "failures": 0
@@ -363,7 +363,24 @@
     "https://blog.naver.com/daily_story85/224499493384": "2026-12-01T16:35:41+00:00",
     "https://blog.naver.com/kseoyoung20/224491536780": "2026-12-02T14:05:20+00:00",
     "https://blog.naver.com/amazing_k79/224501798638": "2026-12-02T14:05:20+00:00",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOVp2eEVkdUZuZFh2T3FuamR1TjFJQ2FPUk9TblBHZkNzNHZFa294eEdWUDJlWXRmTmFyeEs3S1Q0UXY4d1JkcFRJcWRkbWczOU9KQlMxMkRxbXhPTkxEdURhQTZfVHlCSUJpUDRtOWtEQUdtcHfSAWZBVV95cUxOQ0tMazZ6VzRHejYzZWlWdmhpdVA3OVkzRTR3c3NSYjU3Y1JfSjBrSEVBV3hCYkhtNDItMFRnWFIxdm9uUkZNb1RxTzR0eFZYY2dOcHNmUTZmR0tpQkRxZ09IOUlTa2c?oc=5": "2026-12-03T16:28:05+00:00"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOVp2eEVkdUZuZFh2T3FuamR1TjFJQ2FPUk9TblBHZkNzNHZFa294eEdWUDJlWXRmTmFyeEs3S1Q0UXY4d1JkcFRJcWRkbWczOU9KQlMxMkRxbXhPTkxEdURhQTZfVHlCSUJpUDRtOWtEQUdtcHfSAWZBVV95cUxOQ0tMazZ6VzRHejYzZWlWdmhpdVA3OVkzRTR3c3NSYjU3Y1JfSjBrSEVBV3hCYkhtNDItMFRnWFIxdm9uUkZNb1RxTzR0eFZYY2dOcHNmUTZmR0tpQkRxZ09IOUlTa2c?oc=5": "2026-12-03T16:28:05+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XdnA1WVB2X3NnaFJyNWE0R1ZEejFoMTFFVFVSUlJ6VFVmMGlJcGVTREgtSEp5LTJBbExtUkZ1RzBhTWo1RklWcXlTeUU1UTgtWTlUTg?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBycEo1cHFfNmZDWUVGeWNtTnRXMG1FMDhpczdJWXRlbWYxSUFuUDhQSUkyMkpyY0hUWTE4VThIV2RYNVNpZWszTXZlU2hrTDJLd3BfbEVjSS1PZw?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wQUUwX2VtcFlvQmM2Zzl4RlpNV01oMndQbUt2Rjd6R3FsVzZZUko0SGY0NFRVRkY1bmtFRU1iSmNSQlNMT1lNTnozOU1LdDZNNkl3NFl1V2RQOUpCMHhTWdIBeEFVX3lxTE1UMzBqRl9xZnFnYTY2VjlVWlJmblVtVlNHTlJOS1BmUXNOQ19MUlN0cEFBbWRzekZXdXdsdkRhdEpQQVRQQ1BmM0Z5SU9WVkRfYTJoLTl0M2NiZ3JfQXNOaWNhNXJ3ZzV1UEl4LWlmb2xLdmhZellkVA?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZG92QVV2UnVnMlE4YWZud0hWbi1YTU5mTzljcW1yaUI1VEs5Q0tNaUJid3FISXJoaXkzTjk2cHZlc0NtWG03MXlIaklscXFqczlZWFRjNlREVFQ0WTNuaDd0ang?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaVNrRjFjcHA3ZGNJaXZyUGlXRGVXMTFGb0E5MVkwWlZ0SlVibFZubkd0NGtSbjdiU3BqZzhRRnpzd3l2WDRHZkJCQnpJWG1SYWNxd1ZfZVBBZmtmVTdsT09PXzA3bGNibnFjQUZBc9IBc0FVX3lxTE1CTU50RF9hRWJXMm1NSXJ6RVMwSzNGcjR6SDB0TWZXOFU1NE5OeHZsQk5BU3NFS2FBRDlKa1hCcktWdUM1ai13SHNpUTQwdnJoUnRFUWxaMjExTi1JYjZIRWUzZE1ZaWtWNTNOb0lDVmdhRFk?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TYXdFRlFYdnJWZHpvS01hVVoyYnpMWVBPMFVtS0FLV2V3VzNlR3p2Z2hiN01vVEpnTG1OZnI5dlppOU0ybTVUemNxVy1jQXMwYVBaWkxLdnJfa2_SAWBBVV95cUxORW1UblFxRlA2cjlwdUpya3NOWUxvV3lNRDFnVlRGUWVSa3FlNjM5cjlKdVMyZkVlSEk5akZRTml3V1VhYzFfVHRlZ1hUOFhDMk1QalBXdS1aMzlQMG55Sno?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zaHpxYTBkcC1SWDdjQ1F6OWdnYy15TVlWSElpZkJkUEZ2N0IwR0FtQ0lKZktyZlFaWmFIN2tnVHZqSjhMVkE?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56R29yYXFXUnpBeF9sVVZlNTR1T2c0c0Z4UTByYzhjV1lHMzY5SV91UW9WTHNPYlN4XzhaUVppMTZBdUYybGVDY2N6amoxWFE2clNheA?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uZjl4b0p1N0M4a2tkMkFkNmU1OE9GZTczS2UwdW1SUE9EdFZjNUtaMkZHYndhaWlJTzZ3LXdTOVhSOXlobU9zb1RyMnNaN2c3TDRnaklLU0V6Z1luc1RadjI3QkpmaUlHc1NN?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLZHFfcnJGaEF0VUlUQ3ZMNUdmdGZDbzZXZkxQUVc2dWE5SUlTTkF5Unc0T1JJNnBPbmx6NjVEWlZKWG1ieVJIZzVBUlFJTTQwb3hCbDV2SW5jVHRzVnc?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlllLTBoenVVTDZmX2pUbUxLcDRNekd5YUFieTNPT0JqaWFnUU5jUzd2UHV6SWcySjl1NGJKcU90aWFmVjJkT0J3d1VzQ0l0TmY5ZkRmclUyNEg0aWJTTDBXRjN3ZTdDV3RfNGsxV2hLUUtLb1gtQUR5dU5LN1VXXw?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybTlVMFhSQWV6WkQyTFg3VWU0d0FEcmRCTnVFV1kzbC1LQzVXanB1YURyRDlBVm1YcTlOSkhOTk5DdEdncm5LZmh3ZnUxZ2hoc2hSUHNRTXZZSTZDUzlwMUprLWxxQjFnVmVj?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkTVZ2WnVkeWN6em9QSlFvQTkyLS1CVWJPMzFaYUN3UDFHRzdUYkpPNkpYcHJnTjQ4T1V5aGk3b1YwRGxOU3VjOGVVempjU2hTTUludXE4clJ4dGtmdS00X0dhc0J2WFQ4ek8w?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRnVrcUh1akp1Mlk0ZjJ5dFJfN2lrclFCbjBrRUd4VlBncDVUWnpzTU5sd0hFbWREQXhFRV9LODREU2xRLWtkaUdsUDQ2X2g1YXlTdlFzMlJZTU1MZEplNEpPRW9FR2FCRHpR?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE11eUQ0N29tM2xrMXU1QjVKT3FTbVQ3WmUzTDR3THZIM245aEpHT1lwZGs5bWh1Sk8tczZxSXg4a3pKTFBrbGpBV1lPNkhjMWZvbXJFVEZyRnE3Sy1LUWxXXzEzM2x1cld4Rzcw?oc=5": "2026-12-04T08:58:14+00:00",
+    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=367D00D9B3CD8D0FEE150FC3B833223888E9&serviceType=CLIP": "2026-12-04T08:58:14+00:00",
+    "https://blog.naver.com/biseulee_is/224470711632": "2026-12-04T08:58:14+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -374,7 +391,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-03T16:28:05.036263+00:00"
+    "checked_at": "2026-12-04T08:58:14.165218+00:00"
   },
   "consecutive_failures": 0
 }
