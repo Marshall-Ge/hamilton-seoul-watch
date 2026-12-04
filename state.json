@@ -1,19 +1,19 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-04T08:58:14+00:00",
-  "last_success_at": "2026-12-04T08:58:14+00:00",
+  "last_check_at": "2026-12-04T17:41:28+00:00",
+  "last_success_at": "2026-12-04T17:41:28+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-03T16:28:05+00:00",
+  "last_digest_at": "2026-12-04T17:41:28+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-03T16:28:05+00:00"
+    "on_sale": "2026-12-04T17:41:28+00:00"
   },
   "stats": {
-    "runs": 71,
+    "runs": 72,
     "digests": 1,
-    "alerts": 21,
+    "alerts": 22,
     "failures": 0
   },
   "seen": {
@@ -380,7 +380,13 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRnVrcUh1akp1Mlk0ZjJ5dFJfN2lrclFCbjBrRUd4VlBncDVUWnpzTU5sd0hFbWREQXhFRV9LODREU2xRLWtkaUdsUDQ2X2g1YXlTdlFzMlJZTU1MZEplNEpPRW9FR2FCRHpR?oc=5": "2026-12-04T08:58:14+00:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE11eUQ0N29tM2xrMXU1QjVKT3FTbVQ3WmUzTDR3THZIM245aEpHT1lwZGs5bWh1Sk8tczZxSXg4a3pKTFBrbGpBV1lPNkhjMWZvbXJFVEZyRnE3Sy1LUWxXXzEzM2x1cld4Rzcw?oc=5": "2026-12-04T08:58:14+00:00",
     "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=367D00D9B3CD8D0FEE150FC3B833223888E9&serviceType=CLIP": "2026-12-04T08:58:14+00:00",
-    "https://blog.naver.com/biseulee_is/224470711632": "2026-12-04T08:58:14+00:00"
+    "https://blog.naver.com/biseulee_is/224470711632": "2026-12-04T08:58:14+00:00",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CTU50RF9hRWJXMm1NSXJ6RVMwSzNGcjR6SDB0TWZXOFU1NE5OeHZsQk5BU3NFS2FBRDlKa1hCcktWdUM1ai13SHNpUTQwdnJoUnRFUWxaMjExTi1JYjZIRWUzZE1ZaWtWNTNOb0lDVmdhRFnSAXNBVV95cUxNQk1OdERfYUViVzJtTUlyekVTMEszRnI0ekgwdE1mVzhVNTROTnh2bEJOQVNzRUthQUQ5SmtYQnJLVnVDNWotd0hzaVE0MHZyaFJ0RVFsWjIxMU4tSWI2SEVlM2RNWWlrVjUzTm9JQ1ZnYURZ?oc=5": "2026-12-04T17:41:28+00:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FbVRuUXFGUDZyOXB1SnJrc05ZTG9XeU1EMWdWVEZRZVJrcWU2MzlyOUp1UzJmRWVISTlqRlFOaXdXVWFjMV9UdGVnWFQ4WEMyTVBqUFd1LVozOVAwbnlKetIBYEFVX3lxTE5FbVRuUXFGUDZyOXB1SnJrc05ZTG9XeU1EMWdWVEZRZVJrcWU2MzlyOUp1UzJmRWVISTlqRlFOaXdXVWFjMV9UdGVnWFQ4WEMyTVBqUFd1LVozOVAwbnlKeg?oc=5": "2026-12-04T17:41:28+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUlNrRmk0YUU4djJDTTVjeV9QZ0VsYzduRmp1VHN2YjV0V2JIVklVNmp1Y2gyVlEzQThkaS1ZenE1NUFzMnJaMEctRDZMZkxCR3YzVQ?oc=5": "2026-12-04T17:41:28+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvTzhzWW9LMHBPbDBlV0xQUGtFSjRvLUdqMTZGcWtZR0lPYjhaM29ONV9QV3IzMFN2UlFmUGdwc1RUNmY5QWoxSUtKRXI0U1FPXy1jMGRPY0l2Zw?oc=5": "2026-12-04T17:41:28+00:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zYkJZNUlPZzk3ZXFXall1NDRoNWJJdDFyUEszRms1R2k0aEhTTGJCMnhPeDJkdDdCWTktNXVLU3N0NWZkc0N0RmE1WTk5MWNDOVRmWGlwQkl5b042MmZmM19WZWlCa3hiOElNOWFtdFc?oc=5": "2026-12-04T17:41:28+00:00",
+    "https://blog.naver.com/cuztoz/224504299316": "2026-12-04T17:41:28+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -391,7 +397,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-04T08:58:14.165218+00:00"
+    "checked_at": "2026-12-04T17:41:28.775354+00:00"
   },
   "consecutive_failures": 0
 }
