@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-04T17:41:28+00:00",
-  "last_success_at": "2026-12-04T17:41:28+00:00",
+  "last_check_at": "2026-12-05T00:10:42+00:00",
+  "last_success_at": "2026-12-05T00:10:42+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-04T17:41:28+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-12-04T17:41:28+00:00"
   },
   "stats": {
-    "runs": 72,
+    "runs": 73,
     "digests": 1,
     "alerts": 22,
     "failures": 0
@@ -386,7 +386,17 @@
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUlNrRmk0YUU4djJDTTVjeV9QZ0VsYzduRmp1VHN2YjV0V2JIVklVNmp1Y2gyVlEzQThkaS1ZenE1NUFzMnJaMEctRDZMZkxCR3YzVQ?oc=5": "2026-12-04T17:41:28+00:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvTzhzWW9LMHBPbDBlV0xQUGtFSjRvLUdqMTZGcWtZR0lPYjhaM29ONV9QV3IzMFN2UlFmUGdwc1RUNmY5QWoxSUtKRXI0U1FPXy1jMGRPY0l2Zw?oc=5": "2026-12-04T17:41:28+00:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zYkJZNUlPZzk3ZXFXall1NDRoNWJJdDFyUEszRms1R2k0aEhTTGJCMnhPeDJkdDdCWTktNXVLU3N0NWZkc0N0RmE1WTk5MWNDOVRmWGlwQkl5b042MmZmM19WZWlCa3hiOElNOWFtdFc?oc=5": "2026-12-04T17:41:28+00:00",
-    "https://blog.naver.com/cuztoz/224504299316": "2026-12-04T17:41:28+00:00"
+    "https://blog.naver.com/cuztoz/224504299316": "2026-12-04T17:41:28+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUTZOSWdmUnU5NUVRd1Vycl9tSXZIYTB6SXpSRlZHRkp6TW9sNjM4OXN6M1NXMDA5eUMyMkNMeWI2ZFRYQVd1amNQY2thR0d5U0lVUjhlYjRGNjg?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45WkVTcjNxZkpPdzRxZ0Y3Q0F6dUdtTEJKTVFnS28zM2dPQVRkOFIwM3E1QlF0STB3a3lCdXhTekZZclctcERNOWVORHJVd0MzTDl2QQ?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fbHp2blprM2RxMnJjckZhNHpzTGszOFJYNkhGcFkzN21mSEszT25TU0s0ZEJmb0lsS3lmYm1faXpVOWRrNkxQbllyRE9Oc1BlRTJEXw?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uWmVTbTBYT2w2TnVMZVlXNDk0LWUybnlNbzEzS1lQYi1Gb1BUZmQwNHJkOXFTV0lKUzlEekJKSjRPVi0zOFRaYjV5Y0ZvWGhDaWdyUVItVEhna29mTFVhWWU4UXNqY0N6STZqUUg2TEtiVmJrSFVPY29CMNIBgAFBVV95cUxPWk5Xc2dROVNYSHo5eW05dVdkV0JOaXJIOGpURmg5WXdyLWZoNUEzME91R0lsNm4wN0Z2Rzd1M0lXTy1GT1dnY2JQOUdZaWpNdVlTWElnQ1pTTTgyRkVWTjdpdFdzdXpaNTAyd2JqZ1pRSUlwV0dRNWM5eEhnY2czSg?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzeXhGb0xNQlFRc2ZlNVExVldmQzN3czFFTDB5SEQwS0pBLTZBNXpvelRuNmZKNElFX181S1V0SndTMlVCUFFubGJ5NV9NVXM4MWZGRDJ2ZTNOMzgzNXZaNEtSdFJzNlNUTkRJLQ?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SMGJNMzRCMElUZkhYaXlWajlUWENmZl9oWk4xSXJibEljUEVQUm9tOFppVHRwTU1WNVFLc2VraUIweWZFOE1sU3czcHVNZXdoUkxNSVJnV1hJQlU?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FN1kwcXNpR3d6N0hiTVdzUmFSR2h2XzhOOHczYkdHeTNqTzFTZ256blhNY3lid0dyS1hhcWw2NHlOdTNUaEZyS056UWdVQ0JUcGc3NEJtT3hoa1oyWWJCSjNJMm9lc2piQXVWQQ?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSWUxfNWxkeXdRUFlvVmoyWndIbmkyeVZabUZJYkludXlhRGFyVW5TRjFtNC1KeWc0RkwyRjlyRUVTVmViVUl3QmdxWElnZEZiOThYZWZKT2dzUVhBbWFKQTVIZ0RYMlRFNFhUY01jalQ?oc=5": "2026-12-05T00:10:42+00:00",
+    "https://blog.naver.com/travelgoto/224478607798": "2026-12-05T00:10:42+00:00",
+    "https://blog.naver.com/musiiiical/224472378471": "2026-12-05T00:10:42+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -397,7 +407,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-04T17:41:28.775354+00:00"
+    "checked_at": "2026-12-05T00:10:42.840638+00:00"
   },
   "consecutive_failures": 0
 }
