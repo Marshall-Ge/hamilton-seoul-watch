@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-05T07:36:16+00:00",
-  "last_success_at": "2026-12-05T07:36:16+00:00",
+  "last_check_at": "2026-12-05T16:33:20+00:00",
+  "last_success_at": "2026-12-05T16:33:20+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-04T17:41:28+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-12-04T17:41:28+00:00"
   },
   "stats": {
-    "runs": 74,
+    "runs": 75,
     "digests": 1,
     "alerts": 22,
     "failures": 0
@@ -400,7 +400,8 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWk5Xc2dROVNYSHo5eW05dVdkV0JOaXJIOGpURmg5WXdyLWZoNUEzME91R0lsNm4wN0Z2Rzd1M0lXTy1GT1dnY2JQOUdZaWpNdVlTWElnQ1pTTTgyRkVWTjdpdFdzdXpaNTAyd2JqZ1pRSUlwV0dRNWM5eEhnY2czStIBgAFBVV95cUxPWk5Xc2dROVNYSHo5eW05dVdkV0JOaXJIOGpURmg5WXdyLWZoNUEzME91R0lsNm4wN0Z2Rzd1M0lXTy1GT1dnY2JQOUdZaWpNdVlTWElnQ1pTTTgyRkVWTjdpdFdzdXpaNTAyd2JqZ1pRSUlwV0dRNWM5eEhnY2czSg?oc=5": "2026-12-05T07:36:16+00:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE42V3RLZ29idUViaGFNNEN3RUhQU2VwQ1JobUNLTHk4M190Y2NaRXZsc3Ffck5rSU4tYmlWWlc2ZV9HUE9MNzd0b00yNXNLT0ZsSjZyVEpMemdpdlp3SkZKeWNoYkg4dmYxLXNlQWc4b2U?oc=5": "2026-12-05T07:36:16+00:00",
     "https://blog.naver.com/gomi1212_/224504520117": "2026-12-05T07:36:16+00:00",
-    "https://blog.naver.com/alssul_busan/224503384664": "2026-12-05T07:36:16+00:00"
+    "https://blog.naver.com/alssul_busan/224503384664": "2026-12-05T07:36:16+00:00",
+    "https://blog.naver.com/wjdwlsdud6/224505186410": "2026-12-05T16:33:20+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -411,7 +412,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-05T07:36:16.760465+00:00"
+    "checked_at": "2026-12-05T16:33:20.021412+00:00"
   },
   "consecutive_failures": 0
 }
