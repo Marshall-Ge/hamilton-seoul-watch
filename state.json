@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-05T22:47:20+00:00",
-  "last_success_at": "2026-12-05T22:47:20+00:00",
+  "last_check_at": "2026-12-06T12:27:34+00:00",
+  "last_success_at": "2026-12-06T12:27:34+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-05T22:47:20+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-12-05T22:47:20+00:00"
   },
   "stats": {
-    "runs": 76,
+    "runs": 77,
     "digests": 1,
     "alerts": 23,
     "failures": 0
@@ -404,7 +404,9 @@
     "https://blog.naver.com/wjdwlsdud6/224505186410": "2026-12-05T16:33:20+00:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0MXdHTDN1UzFVSmtZRFRzQ3hMWnVRM2pzQWVXalVwVGFwajdVYmRJT3JYcmlkeGNfQ1lYUlVhNktCZ1NycDdkYzYtX01xRFNBQmFsZlJnLVZlZmJVQ0JLZ0xVRS0?oc=5": "2026-12-05T22:47:20+00:00",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2N3U5R0lETU44V3VjYzZUR0NMTTJ2aGFaSDJIWERKYklGSW1xeFpNc3BPTXFZakxOVWpSYmFRZnJiUnR3Q0dFakNtZ2VFNUVSTlRaWg?oc=5": "2026-12-05T22:47:20+00:00",
-    "https://m.ticket.yes24.com/Notice/18753": "2026-12-05T22:47:20+00:00"
+    "https://m.ticket.yes24.com/Notice/18753": "2026-12-05T22:47:20+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhcktSNFZKVnpycVlHTG11T3dHWGRSTFRtUk5DQzBzb1JYeWJOdmVkTkJkSTNSQ1Z4Nms1MHVHcVlUUzVneERETG56VXFEMDJzc0JOV3pyT1ZsZw?oc=5": "2026-12-06T12:27:34+00:00",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zV1E1NWNfRThDWW5PckpiNDFJeENUYkgxTHFxUmZvYUFzWGJsc0Z5Ykg4QnAyTUk1LWVvemJiMDhWSmpocnNQRHNjWkI0SUhuNVHSAVNBVV95cUxPTENuVnNzN0h1Vnljc3pkZjFvaW55VEtTc1VtVG9IeU9zY3NNdUlzbGtWbmY1QWlwd09OVW1HUXN1QlZjNnc1N2ZoY1ZjM2ZxakxiQQ?oc=5": "2026-12-06T12:27:34+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -415,7 +417,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-05T22:47:20.496751+00:00"
+    "checked_at": "2026-12-06T12:27:34.460622+00:00"
   },
   "consecutive_failures": 0
 }
