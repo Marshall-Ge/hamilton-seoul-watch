@@ -1,19 +1,19 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-06T20:47:16+00:00",
-  "last_success_at": "2026-12-06T20:47:16+00:00",
+  "last_check_at": "2026-12-07T02:05:44+00:00",
+  "last_success_at": "2026-12-07T02:05:44+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-05T22:47:20+00:00",
+  "last_digest_at": "2026-12-07T02:05:44+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-05T22:47:20+00:00"
+    "on_sale": "2026-12-07T02:05:44+00:00"
   },
   "stats": {
-    "runs": 78,
+    "runs": 79,
     "digests": 1,
-    "alerts": 23,
+    "alerts": 24,
     "failures": 0
   },
   "seen": {
@@ -408,7 +408,9 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhcktSNFZKVnpycVlHTG11T3dHWGRSTFRtUk5DQzBzb1JYeWJOdmVkTkJkSTNSQ1Z4Nms1MHVHcVlUUzVneERETG56VXFEMDJzc0JOV3pyT1ZsZw?oc=5": "2026-12-06T12:27:34+00:00",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zV1E1NWNfRThDWW5PckpiNDFJeENUYkgxTHFxUmZvYUFzWGJsc0Z5Ykg4QnAyTUk1LWVvemJiMDhWSmpocnNQRHNjWkI0SUhuNVHSAVNBVV95cUxPTENuVnNzN0h1Vnljc3pkZjFvaW55VEtTc1VtVG9IeU9zY3NNdUlzbGtWbmY1QWlwd09OVW1HUXN1QlZjNnc1N2ZoY1ZjM2ZxakxiQQ?oc=5": "2026-12-06T12:27:34+00:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xemdtMzVYVlNVdTNfcFJ2MmNDeUVnZ2VxWlRNMXE0andMRTN1ZVBYR29KdWNBMGNuR3JvV1cyTlBmTkVKTzVvcGpfOEtHeThNcXBmcW8ycXV5d3ZE?oc=5": "2026-12-06T20:47:16+00:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQ25Wc3M3SHVWeWNzemRmMW9pbnlUS1NzVW1Ub0h5T3Njc011SXNsa1ZuZjVBaXB3T05VbUdRc3VCVmM2dzU3ZmhjVmMzZnFqTGJB0gFTQVVfeXFMT0xDblZzczdIdVZ5Y3N6ZGYxb2lueVRLU3NVbVRvSHlPc2NzTXVJc2xrVm5mNUFpcHdPTlVtR1FzdUJWYzZ3NTdmaGNWYzNmcWpMYkE?oc=5": "2026-12-06T20:47:16+00:00"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQ25Wc3M3SHVWeWNzemRmMW9pbnlUS1NzVW1Ub0h5T3Njc011SXNsa1ZuZjVBaXB3T05VbUdRc3VCVmM2dzU3ZmhjVmMzZnFqTGJB0gFTQVVfeXFMT0xDblZzczdIdVZ5Y3N6ZGYxb2lueVRLU3NVbVRvSHlPc2NzTXVJc2xrVm5mNUFpcHdPTlVtR1FzdUJWYzZ3NTdmaGNWYzNmcWpMYkE?oc=5": "2026-12-06T20:47:16+00:00",
+    "https://blog.naver.com/wisenewspick/224506716250": "2026-12-07T02:05:44+00:00",
+    "https://blog.naver.com/ccnt_angel/224506810723": "2026-12-07T02:05:44+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -419,7 +421,7 @@
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
       "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-06T20:47:16.687858+00:00"
+    "checked_at": "2026-12-07T02:05:44.457809+00:00"
   },
   "consecutive_failures": 0
 }
