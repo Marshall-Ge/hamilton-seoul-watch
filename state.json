@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-07T02:05:44+00:00",
-  "last_success_at": "2026-12-07T02:05:44+00:00",
+  "last_check_at": "2026-12-07T11:23:21+00:00",
+  "last_success_at": "2026-12-07T11:23:21+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-07T02:05:44+00:00",
@@ -11,7 +11,7 @@
     "on_sale": "2026-12-07T02:05:44+00:00"
   },
   "stats": {
-    "runs": 79,
+    "runs": 80,
     "digests": 1,
     "alerts": 24,
     "failures": 0
@@ -410,7 +410,13 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xemdtMzVYVlNVdTNfcFJ2MmNDeUVnZ2VxWlRNMXE0andMRTN1ZVBYR29KdWNBMGNuR3JvV1cyTlBmTkVKTzVvcGpfOEtHeThNcXBmcW8ycXV5d3ZE?oc=5": "2026-12-06T20:47:16+00:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQ25Wc3M3SHVWeWNzemRmMW9pbnlUS1NzVW1Ub0h5T3Njc011SXNsa1ZuZjVBaXB3T05VbUdRc3VCVmM2dzU3ZmhjVmMzZnFqTGJB0gFTQVVfeXFMT0xDblZzczdIdVZ5Y3N6ZGYxb2lueVRLU3NVbVRvSHlPc2NzTXVJc2xrVm5mNUFpcHdPTlVtR1FzdUJWYzZ3NTdmaGNWYzNmcWpMYkE?oc=5": "2026-12-06T20:47:16+00:00",
     "https://blog.naver.com/wisenewspick/224506716250": "2026-12-07T02:05:44+00:00",
-    "https://blog.naver.com/ccnt_angel/224506810723": "2026-12-07T02:05:44+00:00"
+    "https://blog.naver.com/ccnt_angel/224506810723": "2026-12-07T02:05:44+00:00",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0eGZWWnVJZjVFNWpHNlYyOER1WkZHaG92NEJzNmJLaFlkWVR0cVVWcU9ldDVBTU5QcGo0TmZzdkxsOXVqa2tSN2Z2MFkySzQyT3pYRldB?oc=5": "2026-12-07T11:23:21+00:00",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMWtzdWpOTkEtckFBUm9VNU45Z3Y4QV9nNkMtUjRSOTZLWlRZS1lpbkU5WEhWTG1ZZ3QydXRma1BIeFd5NnEyT0dnV0RzcER3SEU1d2ZhaTJkVXlZNDhwNXpvdHZoOEVOc0M5cDBLMF85bGFOaTVJSV9R0gF6QVVfeXFMTWdoR3dDeU1aOWZmak5UMWl5VkVPMHNpd28zU1QxNzBlRWw2S3VWbWtOUTFPckFTMEpJaWF2VG9ZVE9jU3hNUEdQak5ZMkY0ZUJfUFQ4ekoyaVI2eHRGS0FPVGlRRkpIUGFaR0Y2WjhkaG04RTF1dU53RUE?oc=5": "2026-12-07T11:23:21+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOTGNVRk5iN0RDSHR0ZXpLVFhreWVQLXE4R29KdTYybmhrMUt6aDhVY0dZUklmdXREN2NHSV9ON3VMaVJqZXJlTGZhMVAzMTlLTGtUZWJsYkw5UdIBWEFVX3lxTE5VSDRINE1zRlY4MFc2ek1SZ0xEMzVPUkFiakdaSWNlamVOb0dWbFhrOV9aMUNMU0tfVXBscE5WNGhQV3QxeVZNYXNhSklLMHQxRDBJN2UwQU8?oc=5": "2026-12-07T11:23:21+00:00",
+    "https://blog.naver.com/hotstory_now/224506793768": "2026-12-07T11:23:21+00:00",
+    "https://blog.naver.com/affirm1200/224506854342": "2026-12-07T11:23:21+00:00",
+    "https://hamiltonmusical.clipservice.co.kr/": "2026-12-07T11:23:21+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -419,9 +425,9 @@
       "“티켓 구하기 가장 힘든” 뮤지컬 ‘해밀턴’ 부산·서울 공연, 11월 11일 프리미어 티켓 오픈 - ER 이코노믹리뷰",
       "브로드웨이 신드롬 ‘해밀턴’ 내한 \"전 세계 주역 총출동\"...11월 11일 티켓 오픈 - 에너지코리아뉴스",
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
-      "뮤지컬 <해밀턴> 내한공연–서울 프리미어 티켓오픈 안내"
+      "해밀턴 뮤지컬 티켓 오픈 11월 26일, 부산 오전 11시·서울 오후 2시"
     ],
-    "checked_at": "2026-12-07T02:05:44.457809+00:00"
+    "checked_at": "2026-12-07T11:23:21.647428+00:00"
   },
   "consecutive_failures": 0
 }
