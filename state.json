@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-08T11:13:46+00:00",
-  "last_success_at": "2026-12-08T11:13:46+00:00",
+  "last_check_at": "2026-12-08T22:23:33+00:00",
+  "last_success_at": "2026-12-08T22:23:33+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-08T11:13:46+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-08T11:13:46+00:00"
   },
   "stats": {
-    "runs": 82,
+    "runs": 83,
     "digests": 1,
     "alerts": 25,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE90c3ZmTFVjQUN6YUw3U3RjcDNmOFpzNkZzaWowdXFsS05pLTBSNk9DZ2pkWTVMTlhRUzhBc25LRENCOUF2dVdITkxRV2tHekJYWm1GYUxVZjBlLVNSOGhZb1lLWFZocm1JNWZXONIBcEFVX3lxTFBhcmZfQ21Qb2tQUUJPMDllSC1yazNpTTBHWTRITThiWFRxUjBPb3pWY2FQWE5PZGJUMkNUeWxVRG1oTVk4RkdtYjQ4NFNyWXE0VjgySnB4bGt1bjNJMERSYnNQcFFUSmYxNlZLUVU5WU0?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWppYmpVeGl0Szg1QXVJUjR5ZEF0bTBEa25mbXVvNGp5ZURVQ1dHT2N6WnAtcjlRZk9fcHBDWFYwaDRqSnRRNWloRDloZGJpVzctRUFwQmctcThEVTRWbDRXVlFqVmliblJZUDJfYnRrdDVuNWFzRXZXT05TcmkzZw?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDamNfbzRodlpsSlBwYnhfYUlpR252VmpsQ2Y5ZFF6b29sUWhVeGk4Nzgtb3NEVHFfMFRON2JJQWVKSlYxbXA0UkpSRjBxbkhwaXBpY0Q4b0ZMdS1SSEU4ONIBeEFVX3lxTFBIZGxyVm5QTmxHdlEyVHRsRDNlajZQVEo0ajlvaExzVkJvR3J5cThRTnh4NmFIUmpFRVRxa0xxZ1BVZEdiemM0QUxrYzU0MUxHVVkzU1BIeUNhS3NfVWpxVHRDQkRvdWpRRFhPdDRGd3pBYkVkT0NXRQ?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96VktyWHlXaGkxTHN2Mm5MbVpGZjRuQmFoLUtlMURVRl9qRUhPb1NCc01TYWlTbXhNSVROOWVvWlVpV0FrMm1FeXpfMkNqTVBoSlB3WVlrSDhQQdIBWEFVX3lxTE0wbXcwb0ZDVlNpYzhGUDJCZTZnU0xuQS1QMFFXUHhXN3VnQlZnQzVLeGFPXzZEYVdwMnZQR0ZXeHdlV0hPa0Z3ZF9PdmQ0NzZvcFVpSWg4U0s?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUzVEb3ZpdHJXd1NlcDY2Y2RqNnBISEJZNDZad2JIZ19zalBVdkVwV1RZbDlZREw1N1R3al8yYjdvVHV0QVQ5VXYxZWpDcTk2TXQ1WGNxTjdGS2tNcmc?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE41LWxfMjFuZ3ZJQXQ3Mk04WFdUdW9EUFBuYmxJZ2Rjcm15NWR3MG1RbkRyV08tcjZtZ2U5b3JmYXVia0lITXY2M0pMbk10UDBCeGhHTXM5NVVjZjltY3hzMndoeTZIbWdJMXJOSGZ0NA?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBobjVyU2o4Z3VIRmVuZzlFajBQSTlDdGJtSnRkMzhKUFNXcFRpZXh4RHd1U3U4bUhwczVaQkR0VUIzQ1F4RUFwWkxsUm4zMzdYVm1Pc1dWWUt5TERvMjJqS2hmazRtZw?oc=5": "2026-10-25T11:24:47+00:00",
@@ -416,7 +412,11 @@
     "https://blog.naver.com/soosoo8686/224502630807": "2026-12-08T00:37:02+00:00",
     "https://blog.naver.com/ymympick/224506801605": "2026-12-08T00:37:02+00:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94c0pHYjl0MEJmRUltN1lfeGhYX2l0ZDNMOEhfMDlmOVFSTWY3N0Q0ZXQwRmdmZF9seVJmY0ptTG1FbGs1bkFINGtoQXd0M1NRRXBvaENR?oc=5": "2026-12-08T11:13:46+00:00",
-    "https://blog.naver.com/osm7745/224508282152": "2026-12-08T11:13:46+00:00"
+    "https://blog.naver.com/osm7745/224508282152": "2026-12-08T11:13:46+00:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56V3lvd1BFVGdheGtzWC1PbjdlSlp6R0hvcHFYZVlWeVBjei1lWm9CWV9FY1BWS0FndF9xU3JtQmowbEVQUlYtRmpEaE5sMl9RRXdyMGloM3VsZ1Vt?oc=5": "2026-12-08T22:23:33+00:00",
+    "https://blog.naver.com/recor_d0/224509252567": "2026-12-08T22:23:33+00:00",
+    "https://blog.naver.com/kms25522/224509135335": "2026-12-08T22:23:33+00:00",
+    "https://blog.naver.com/info_life722/224508692668": "2026-12-08T22:23:33+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -424,10 +424,10 @@
       "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈 , 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ....",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
       "“티켓 구하기 가장 힘든” 뮤지컬 ‘해밀턴’ 부산·서울 공연, 11월 11일 프리미어 티켓 오픈 - ER 이코노믹리뷰",
-      "브로드웨이 신드롬 ‘해밀턴’ 내한 \"전 세계 주역 총출동\"...11월 11일 티켓 오픈 - 에너지코리아뉴스",
-      "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스"
+      "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
+      "브로드웨이 신드롬 ‘해밀턴’ 내한 \"전 세계 주역 총출동\"...11월 11일 티켓 오픈 - 에너지코리아뉴스"
     ],
-    "checked_at": "2026-12-08T11:13:46.104394+00:00"
+    "checked_at": "2026-12-08T22:23:33.737539+00:00"
   },
   "consecutive_failures": 0
 }
