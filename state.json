@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-08T22:23:33+00:00",
-  "last_success_at": "2026-12-08T22:23:33+00:00",
+  "last_check_at": "2026-12-09T06:51:13+00:00",
+  "last_success_at": "2026-12-09T06:51:13+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-08T11:13:46+00:00",
@@ -11,15 +11,12 @@
     "on_sale": "2026-12-08T11:13:46+00:00"
   },
   "stats": {
-    "runs": 83,
+    "runs": 84,
     "digests": 1,
     "alerts": 25,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUzVEb3ZpdHJXd1NlcDY2Y2RqNnBISEJZNDZad2JIZ19zalBVdkVwV1RZbDlZREw1N1R3al8yYjdvVHV0QVQ5VXYxZWpDcTk2TXQ1WGNxTjdGS2tNcmc?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE41LWxfMjFuZ3ZJQXQ3Mk04WFdUdW9EUFBuYmxJZ2Rjcm15NWR3MG1RbkRyV08tcjZtZ2U5b3JmYXVia0lITXY2M0pMbk10UDBCeGhHTXM5NVVjZjltY3hzMndoeTZIbWdJMXJOSGZ0NA?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBobjVyU2o4Z3VIRmVuZzlFajBQSTlDdGJtSnRkMzhKUFNXcFRpZXh4RHd1U3U4bUhwczVaQkR0VUIzQ1F4RUFwWkxsUm4zMzdYVm1Pc1dWWUt5TERvMjJqS2hmazRtZw?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lV2ZDZ2cxc3RhWUVVN1JpUXgzeUh2N2o0Q24zWTVaZjNCcnBEVlJ2WWhUTGQwUVYzaE5oLVlJeE9PbHdvRmNmUjdDLUJaSGNJUjZJZDA2aXdZQQ?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDV1prYmY3QjZPNF9wQWdaMmp3TDdWNmF5Z3dvdWtBM25nSzZhYnJ6R1VUbllQa1NldXBzMk1DM1ZLRWIzNEhycDJnMEhGS2JYT0RfOEJwZDJ5MFRzRHZlbGJxY1BFcWkzOUNJelJIRE8?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCcWZGQktUX3dxZDZqeW9NRVdGVVA4Zl9DaGlvSmtyWWYtLWo4ZkU2eHJyYkJ3Z2xtQmNVb19reFdKNW4xN0J2bjVMblUySXZiTktxamVIbVFjSllsN2JQZWR6MzFSTW44QXM0?oc=5": "2026-10-25T11:24:47+00:00",
@@ -416,18 +413,21 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56V3lvd1BFVGdheGtzWC1PbjdlSlp6R0hvcHFYZVlWeVBjei1lWm9CWV9FY1BWS0FndF9xU3JtQmowbEVQUlYtRmpEaE5sMl9RRXdyMGloM3VsZ1Vt?oc=5": "2026-12-08T22:23:33+00:00",
     "https://blog.naver.com/recor_d0/224509252567": "2026-12-08T22:23:33+00:00",
     "https://blog.naver.com/kms25522/224509135335": "2026-12-08T22:23:33+00:00",
-    "https://blog.naver.com/info_life722/224508692668": "2026-12-08T22:23:33+00:00"
+    "https://blog.naver.com/info_life722/224508692668": "2026-12-08T22:23:33+00:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWk5rYWxFbVJpdlM2MTZ3SVRtcmVvQm5Fc203MjF0eUx5V2ZuV3JQUTkxeUZKR2RsYXZfNlE1bjFQZHVXejBYeUozUlg2WmJpSE1iZ0lEWGJjaFFxbUExZmEyd2JKT2FmNXc0?oc=5": "2026-12-09T06:51:13+00:00",
+    "https://blog.naver.com/jwy204/224509613433": "2026-12-09T06:51:13+00:00",
+    "https://www.youtube.com/watch?v=S3-aNEcBXYY": "2026-12-09T06:51:13+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈 , 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ....",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
       "“티켓 구하기 가장 힘든” 뮤지컬 ‘해밀턴’ 부산·서울 공연, 11월 11일 프리미어 티켓 오픈 - ER 이코노믹리뷰",
       "'해밀턴' 월드 투어 캐스트 공개…부산·서울 11월 11일 티켓 오픈 - 엑스포츠뉴스",
-      "브로드웨이 신드롬 ‘해밀턴’ 내한 \"전 세계 주역 총출동\"...11월 11일 티켓 오픈 - 에너지코리아뉴스"
+      "브로드웨이 신드롬 ‘해밀턴’ 내한 \"전 세계 주역 총출동\"...11월 11일 티켓 오픈 - 에너지코리아뉴스",
+      "뮤지컬 《 해밀턴 》 첫 내한공연｜11월 26일 티켓팅 ·서울 부산 일정·좌석 가격·캐스팅 정리"
     ],
-    "checked_at": "2026-12-08T22:23:33.737539+00:00"
+    "checked_at": "2026-12-09T06:51:13.097574+00:00"
   },
   "consecutive_failures": 0
 }
