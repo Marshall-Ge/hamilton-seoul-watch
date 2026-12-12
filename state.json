@@ -1,27 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-11T19:19:32+00:00",
-  "last_success_at": "2026-12-11T19:19:32+00:00",
+  "last_check_at": "2026-12-12T10:10:29+00:00",
+  "last_success_at": "2026-12-12T10:10:29+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-11T03:04:23+00:00",
+  "last_digest_at": "2026-12-12T10:10:29+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-11T03:04:23+00:00"
+    "on_sale": "2026-12-12T10:10:29+00:00"
   },
   "stats": {
-    "runs": 88,
+    "runs": 89,
     "digests": 1,
-    "alerts": 27,
+    "alerts": 28,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBZURjNjIwbW1iR0lqWEJFOEw0QlRlY3NvOXc5NG1hb0ZkVGV3M3VNY3hDNS1tT1JrVkhKYUhTVmNMcFBxRTdxVzF5cTR3bjVqejBOeExfTV8?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VWGd4cDR6a3JaZzJwQlVLcTUyMHB6MGFGS090TTAyRHpYWjVKTHUyYW1UZ0xQYWpMaV83dmlWY29DWDU5cXUySy1kZHU3amMycVB2WA?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE94Uktfd2pZTGhMX19TNFU2WDBDekJrdzFyTVZzN2pNZWI1SmN6Y3l1Nmx1VVdsRFg3SDItUEp5dTd5dU1LV19fUjRvS0xYWW80ZEVCMm1acDdYTnc4NjdhX3NPT0IzVUZKejFPZmRGd2RRdjg?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFAzREx3QXdJN2libk80alpnN0k2SXYxTG4zb0pIQmJxWmlHdWtGaGdXU3BRSTh6RjhOZDN6NjZHVzltdHc5X3JiWk42ODF1QnF3YWlzd0k0eVA1TzZxdk93MlplaWVpdEZZQnJaMDJJc0Vjdw?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UW5rNFV5X0I1bGQ0X1Zuem9CeTJ4a1g5S0EzeDJXT3ZFdm0zMjd0T3BvMkl4SzJVekJvbFh1VUJNdkl5N3cwa1VqNHpJRDZJS0JPNERaZkNTVFFacld1ay00dWlaeGNM?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcE1MMzI4bmNVTC1GVnpQSzFxZklIeWcyZ1BaVUc3SmZsZGRNLXVEX3JFRTI5WmVWcUkwbXVyRmN3VS05ek00NmlPVzBiYWZ6eUpXUHRhbzhkOXFfbWgtLV8xcHdoRVZfZTlIR0Q2T05YTEtuTnNMd3YwZGNoejdCU2hwRnBxWmtoVXp3V2M5RTRwb0hHUGlsVUIzRmJDZWdiTU5IMVBFODhVSTI2aGVsS25qQTI1b3BaTFg3b0lILUhReDdKNUpnQS03MTJwWV9EYk55aW1CaVZCOUJvaC1fVG80NmNnMDNId09FWFozdkVoU2RkT3VremhOQkt0QXZNYjU5ZmZUZlBBeGxYTnltWXBrVkRVMi14ekotSFhFWGY3SzA?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tY2k1bFVab09ZUmFUSUlMM1V0MFhaM0Fsa2ZpbmxDZTBUTHlpbmRaeTZLMzRORjlqa3hYRGVjSTVZQ1NCcG95bmQ5bmg0SVFxQmphbU9BQkdSaXVhTVpMYTMyT3JIUy1PRnZCb9IBcEFVX3lxTE5LNEFudm01UGo2VFdNbzlRVjU3Qi1oRUp1OXV0U2pwR0FOdW5zRmJEcnRoQ3RzOGYtZS1zdUp5a2RGbml1bTIyWGtrQWo3Y2QxUWVwakVzUFZROFo5Q1FnTFhEZU1CS21IcmZtMnI4aU8?oc=5": "2026-10-25T11:24:47+00:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBObEpzaFZGbnJGRTN1VVdSOFpISlJnTTlXaWVNTURNSllPTXJ4WHI4amxtYTlvUkFxWFAyZHlkNTltS3J2NTE0dTZmRXIzT096RHhJZXVXTGNCdmpFejVlT3M1TE4?oc=5": "2026-10-25T11:24:47+00:00",
@@ -416,7 +411,12 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14V0JkNzR5RTNRcnJpUnd2UXdsdEZKb0FKeFFCX3pka1lqX0R2Njh1RGJxeGRaQVQwdDN0dmE0R2ZCMzZsdVBvd1BXTXNZX0hoNDFuMDdMMDRIdG5acm14RS1jOA?oc=5": "2026-12-11T19:19:32+00:00",
     "https://blog.naver.com/clms70/224512721929": "2026-12-11T19:19:32+00:00",
     "https://blog.naver.com/busanbrothers/224512270366": "2026-12-11T19:19:32+00:00",
-    "https://blog.naver.com/dyjy2115/224512549387": "2026-12-11T19:19:32+00:00"
+    "https://blog.naver.com/dyjy2115/224512549387": "2026-12-11T19:19:32+00:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lcXA3Z2xGSGZLdzQ2LWtCbkFUdGZ3bkJrODBnYnh2b2pCY0tFWWxuVzhYSXZ2c19iX1lIS3M3NE9UamRNVTJYbzA5TmgxSUNXX2RV?oc=5": "2026-12-12T10:10:29+00:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtTnF2dlhhak0za014OV9pZ0pBVDNacElDWHR5WTN6T1RZay1haWZ5djJ4N2tJREpXRElnZjV1WXd4VzJCZ3gydUlYVWg1OVJPWkxlWWdOOVNhWmt1?oc=5": "2026-12-12T10:10:29+00:00",
+    "https://blog.naver.com/everday_pit-a-pat/224508220790": "2026-12-12T10:10:29+00:00",
+    "https://blog.naver.com/0__0_0_hyun_ji/224513505189": "2026-12-12T10:10:29+00:00",
+    "https://blog.naver.com/meejy100/224513644319": "2026-12-12T10:10:29+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -427,7 +427,7 @@
       "해밀턴 서울 티켓오픈 11월 26일, 10달러 티켓 주는 회차는?",
       "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연"
     ],
-    "checked_at": "2026-12-11T19:19:32.928294+00:00"
+    "checked_at": "2026-12-12T10:10:29.070811+00:00"
   },
   "consecutive_failures": 0
 }
