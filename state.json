@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-13T15:29:33+00:00",
-  "last_success_at": "2026-12-13T15:29:33+00:00",
+  "last_check_at": "2026-12-14T05:49:35+00:00",
+  "last_success_at": "2026-12-14T05:49:35+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-13T15:29:33+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-13T15:29:33+00:00"
   },
   "stats": {
-    "runs": 91,
+    "runs": 92,
     "digests": 1,
     "alerts": 29,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYQVJtMWtkZkhqQlBwVHBQQ0pkWVV0RzVZRmxIbUh3M0tfRGtqR1RZR1hPUDJyUkluSmR2U2ViTllHRXYteW9ZcHhHWGZGbkNIQTYtQThNbnBjUQ?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oY01PR3dKTnNncDJXZkZzZ085bWJpMTdfTlVkMjhEY1BIdFBYSXhTazE5RE1PbGQ2TFJydmhoUWlTLW5NNVg1UXpMRVdjMWtaNVFLcW9XYkZGTi1rejQ2LUZObVlULUFnRFlFSGZ3?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PcjFwemJWcXFNcTc3ZUxxRWZtdVlXZ0lmRDVVeThhMmlfR2hpYlNhZ2E3RWtyRzhHYUxLT0FHamVBNXR5cXV1VnB6cE5ISEdOYXYzSWtTSnE5VW1GeXpaMFhRUzBwZw?oc=5": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xbHZXalZZb0E2YlB6UURrelUxWlFKQllMWjdNZV9TdkV6eTltb3VtU3hWc2d4WTA2S3A2OF9ZZ0g2dDd4MWdNVVZ0NjNUbmZpX2lKNXFOSkhRaWNLX1ZMVUNuXzA4dw?oc=5": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/hanseul73/224439226162": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/hunimoya/224439225447": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/sendoh326/224441937434": "2026-10-25T11:24:47+00:00",
@@ -416,7 +412,11 @@
     "https://blog.naver.com/meejy100/224513644319": "2026-12-12T10:10:29+00:00",
     "https://blog.naver.com/author_me/224514074530": "2026-12-13T01:58:37+00:00",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BcEJTUmwtWnhOMWlWOEVFbG1mM2NnRWxqTWpLYjh0ZDV6cjVMWE1GMTRMWTlHTkNHNDExZEpwaDBUQkhzSWdWczhB?oc=5": "2026-12-13T15:29:33+00:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWmowYmQ2YWtYc2NIQTdsWElXajFvdGdRZzdSVmRXenZOcFVCdzJzRlVGU2pPRGxoZ3c2ams2enhSWW9ZWEc2U2d0cjJiNzd0NDFV?oc=5": "2026-12-13T15:29:33+00:00"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BWmowYmQ2YWtYc2NIQTdsWElXajFvdGdRZzdSVmRXenZOcFVCdzJzRlVGU2pPRGxoZ3c2ams2enhSWW9ZWEc2U2d0cjJiNzd0NDFV?oc=5": "2026-12-13T15:29:33+00:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82Zlk2QWxZb28zd3ZPY0s5OExLeF91M0UzeU5iTkN0djdLdDIyZHFfdTdsNnFXYS1zM291amhEZFJfeW1XU2lSODh5Nnp2OE9nX1lv?oc=5": "2026-12-14T05:49:35+00:00",
+    "https://blog.naver.com/apple0504-/224515163526": "2026-12-14T05:49:35+00:00",
+    "https://blog.naver.com/nike1004pjk/224515537623": "2026-12-14T05:49:35+00:00",
+    "https://www.dreamtheatre.co.kr/PERFORMANCE/PERFORMANCE/DETAIL?NUM=131": "2026-12-14T05:49:35+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -427,7 +427,7 @@
       "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연",
       "해밀턴 내한공연 서울 티켓팅 ·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지"
     ],
-    "checked_at": "2026-12-13T15:29:33.402455+00:00"
+    "checked_at": "2026-12-14T05:49:35.953627+00:00"
   },
   "consecutive_failures": 0
 }
