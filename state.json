@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-14T23:32:50+00:00",
-  "last_success_at": "2026-12-14T23:32:50+00:00",
+  "last_check_at": "2026-12-15T16:58:03+00:00",
+  "last_success_at": "2026-12-15T16:58:03+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-14T23:32:50+00:00",
@@ -11,18 +11,12 @@
     "on_sale": "2026-12-14T23:32:50+00:00"
   },
   "stats": {
-    "runs": 93,
+    "runs": 94,
     "digests": 1,
     "alerts": 30,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/sendoh326/224441937434": "2026-10-25T11:24:47+00:00",
-    "https://www.expedia.co.kr/": "2026-10-25T11:24:47+00:00",
-    "https://www.expedia.co.kr/Cheap-Flights-To-Hamilton.d3963.Travel-Guide-Flights": "2026-10-25T11:24:47+00:00",
-    "https://blog.naver.com/estateagent3/224439916464": "2026-10-25T11:24:47+00:00",
-    "https://blog.naver.com/withinnews/224438661447": "2026-10-25T11:24:47+00:00",
-    "https://www.waug.com/ko/activities/158329": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/art_07/224447337430": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/finalroyal/224441355950": "2026-10-25T11:24:47+00:00",
     "https://blog.naver.com/purple100-500/224441381776": "2026-10-25T11:24:47+00:00",
@@ -416,18 +410,24 @@
     "https://blog.naver.com/nike1004pjk/224515537623": "2026-12-14T05:49:35+00:00",
     "https://www.dreamtheatre.co.kr/PERFORMANCE/PERFORMANCE/DETAIL?NUM=131": "2026-12-14T05:49:35+00:00",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LVWJINHB6U1Y0YlNzaTctUWcxTXFqVEhzNnFqM0ozYjVTTkNsZzFpYVR0bFJwVW5XeGFXUXFMSmN2MTBUWVN2Y2l3VU5SSm55anZDLV9uVVVIRGPSAWBBVV95cUxQTXY3aEJlNjZ3X1dnM2YzZF9ObE41bzZZenJnakd1a3hLRktpRFhrXzBFODcyN1hVOHcyWF96RHZob1pueUtPcjU0Y1hMZ1hjeURxS0sxUkFrc2JybERDTEU?oc=5": "2026-12-14T23:32:50+00:00",
-    "https://blog.naver.com/namnaraum/224515614720": "2026-12-14T23:32:50+00:00"
+    "https://blog.naver.com/namnaraum/224515614720": "2026-12-14T23:32:50+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13bHdfUWd4aUVZbE5WSHZEeXlkSFZ1U2JSY19JVk1ON2dpVTdwZGs4aGY3cTc4UTI2dG1WN1hHLTZzakdhRUd1NC05cjlEb1lPNml0RG84OTZ4Y2_SAWBBVV95cUxNamp1eWEwMXZpRk9iUEZQRkJOMEs2VGFxYWpuNl9FSGNHbG14TDhKQlNBYzdTYkVzTzdBeWlDNEZHRHROOGpqS0p6MFY4ZTZWek9ZQXhvUHBuUUxEcG1GTVM?oc=5": "2026-12-15T16:58:03+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94QXBGN1ZfWjNSWDFOM1dHOUxYRlhRSlJpS24xeXF1d1I4Vzk5dXBQeFhjaGt6YnVWSzE2dlpVYXFvOUkzYW9vN3plVm9QSkNBWUZpN1pXOTNLNUnSAWBBVV95cUxQc0YtMWg0dlJsd1k2amFscFc4eTAtNTZ5MGlWZXB2blZ6aldZVkd0RDJSNjBobmVNUFlrT0hPWXVFUkNYSkJoUndHWTFVd0o2X2JqbkNSM0lmM3lCN2ZsRU8?oc=5": "2026-12-15T16:58:03+00:00",
+    "https://blog.naver.com/itspec90/224517383879": "2026-12-15T16:58:03+00:00",
+    "https://blog.naver.com/clever_21/224517307624": "2026-12-15T16:58:03+00:00",
+    "https://blog.naver.com/oh19999/224516962809": "2026-12-15T16:58:03+00:00",
+    "https://blog.naver.com/bukconsulting/224516743473": "2026-12-15T16:58:03+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "뮤지컬 《 해밀턴 》 첫 내한공연｜11월 26일 티켓팅 ·서울 부산 일정·좌석 가격·캐스팅 정리",
       "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연",
-      "해밀턴 내한공연 서울 티켓팅 ·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지"
+      "해밀턴 내한공연 서울 티켓팅 ·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지",
+      "www.sejongpac.or.kr › B0000049"
     ],
-    "checked_at": "2026-12-14T23:32:50.628872+00:00"
+    "checked_at": "2026-12-15T16:58:03.640724+00:00"
   },
   "consecutive_failures": 0
 }
