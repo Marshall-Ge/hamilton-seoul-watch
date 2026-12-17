@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-16T18:27:00+00:00",
-  "last_success_at": "2026-12-16T18:27:00+00:00",
+  "last_check_at": "2026-12-17T06:18:16+00:00",
+  "last_success_at": "2026-12-17T06:18:16+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-16T07:51:05+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-16T07:51:05+00:00"
   },
   "stats": {
-    "runs": 96,
+    "runs": 97,
     "digests": 1,
     "alerts": 31,
     "failures": 0
   },
   "seen": {
-    "https://www.themusical.co.kr/News/Detail?num=14761": "2026-10-25T11:24:47+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KM2NRTUtMeDZtckZHWUFBT3hoek8xQ1BfUkd0eFVJb18tRE5jUTM0WnAyRktXbk9Lc3diNUlfZzB5R2lBZHVoQlhKdXlQSUx0RVVZYUFvekdqdE5aU1JrWEJhbkgtdw?oc=5": "2026-10-25T17:54:57+00:00",
-    "https://cafe.naver.com/directwedding/9329420?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpcmVjdHdlZGRpbmciLCJhcnRpY2xlSWQiOjkzMjk0MjAsImlzc3VlZEF0IjoxNzkyOTUwOTAxMzE2fQ.VOzS0EedcfPpobjSe2Tet-OIUkylR9no3BdX4TqvRJI": "2026-10-25T17:54:57+00:00",
-    "https://blog.naver.com/wait_forme/224447493258": "2026-10-25T17:54:57+00:00",
     "https://cafe.naver.com/directwedding/9329420?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpcmVjdHdlZGRpbmciLCJhcnRpY2xlSWQiOjkzMjk0MjAsImlzc3VlZEF0IjoxNzkyOTc0NzYwNjg4fQ.DqUtqtRfh6XQ1fYSJ6Abrk6845o_nt2IH53wQ63NpPA": "2026-10-26T00:32:36+00:00",
     "https://blog.naver.com/s0ye0nnn/224445022103": "2026-10-26T00:32:36+00:00",
     "https://blog.naver.com/bosung_foto/224445875639": "2026-10-26T00:32:36+00:00",
@@ -416,18 +412,22 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44U0llZms0WFpadGlHV2htZ3NLcEg5di1NSlNiM1d1Nm9NcFRtei0wT18ydl9SbHlTR252T09DYmpCVHNMSUJMYVMxcC1TTmhMMWZpaVpuYlBZbXfSAWBBVV95cUxQVlhIYnNXWnZwRGZhMW56U3VGbXFhb0pxaEtaMXVObDVVS1hUeDZ3T29WMUF1cVJjT1BLZVlsaWRJUW8tQ3BHcEoxOElkMmtqWVZZSjh5WVdUdTdSYWxINzg?oc=5": "2026-12-16T18:27:00+00:00",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TRWhBel9SeXZDc2JMbUtNV1FlaUZqY1VRODBOSElpVTZsZnRuMHdfY2k5MExtcDJiR0VybU5KR3FZZGgtNjJKa2l5WVdsRkZaWHdBd0JPZEl6RzTSAWBBVV95cUxNbjFrVkpQcS1icnVMbUF0Tzh4eGp0XzEtM2xSWHdYbXFFLUIxR0Q0Ymo2a3JzSEIydE1KSi13aGtlNDFZU3ZxN3JFbnFacEJkcjloTVV5WEZZcncyTlFPSGo?oc=5": "2026-12-16T18:27:00+00:00",
     "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=6AC6D8E5F17E0318CDD8A21E8A84BECBD909&serviceType=CLIP": "2026-12-16T18:27:00+00:00",
-    "https://blog.naver.com/culturereni/224517639250": "2026-12-16T18:27:00+00:00"
+    "https://blog.naver.com/culturereni/224517639250": "2026-12-16T18:27:00+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHdEpES2Y4ZGdlSjhlUHBMWDlmN0xqcUUxamd2VVNKOGRwNGYyY3JSa21uMndNUlMxOUdxWmJNNHQ2QmtEYWFyQTIyYVNzWW8yQmp2QUNRUWw5aHfSAWBBVV95cUxQNURzbDVXZEI4dWQxYm9rNWxPWDNRZXlOcGlaNHhFWVRLNVFGVnRpdDhKNmdYWHdQWjBOZVJyTGV5WGVlOFY2TWUxT2JSMHcyWk5RS2pzb3ZIeUJQRjdZT0o?oc=5": "2026-12-17T06:18:16+00:00",
+    "https://blog.naver.com/tolld/224520097452": "2026-12-17T06:18:16+00:00",
+    "https://blog.naver.com/moneyfree100/224520006609": "2026-12-17T06:18:16+00:00",
+    "https://blog.naver.com/ehdvud1342/224520262444": "2026-12-17T06:18:16+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈 , 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ....",
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "해밀턴 뮤지컬 티켓 오픈 11월 26일, 부산 오전 11시·서울 오후 2시",
-      "뮤지컬 해밀턴 내한 서울 1차 티켓오픈 11월 26일(목) 오후 2시 | 세종문화회관 가격·회차·예매처"
+      "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연",
+      "해밀턴 내한공연 서울 티켓팅 ·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지",
+      "부산 해밀턴 드림씨어터 A석 8열 시야 및 자막기 위치"
     ],
-    "checked_at": "2026-12-16T18:27:00.881866+00:00"
+    "checked_at": "2026-12-17T06:18:16.239682+00:00"
   },
   "consecutive_failures": 0
 }
