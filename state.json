@@ -1,26 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-20T13:12:31+00:00",
-  "last_success_at": "2026-12-20T13:12:31+00:00",
+  "last_check_at": "2026-12-20T17:43:26+00:00",
+  "last_success_at": "2026-12-20T17:43:26+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-19T17:14:15+00:00",
+  "last_digest_at": "2026-12-20T17:43:26+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-19T17:14:15+00:00"
+    "on_sale": "2026-12-20T17:43:26+00:00"
   },
   "stats": {
-    "runs": 107,
+    "runs": 108,
     "digests": 1,
-    "alerts": 34,
+    "alerts": 35,
     "failures": 0
   },
   "seen": {
-    "https://cafe.naver.com/directwedding/9329420?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpcmVjdHdlZGRpbmciLCJhcnRpY2xlSWQiOjkzMjk0MjAsImlzc3VlZEF0IjoxNzkzMTQ1NTg3MzYzfQ.u3eaVv0ivpfNIpbdHDfcCxLFYL3jrjHffUziycJPibk": "2026-10-27T23:59:43+00:00",
-    "https://blog.naver.com/rbngpw/224448407091": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jVjRDNmRoMjYzQnlVclBkNWZBbjFVSm5SUXU5elFEUUtGVnk5ZmdwV1MxYXV4WGFpWDZXRlN3cVlLSWFlQlZwZEVJa2tlREREa09tTQ?oc=5": "2026-10-28T10:42:16+00:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNHEwNHNielpfSkRvN3NHeU5UYlFRa25JUnU1bW9aOEJDUFFMYjctakNMeUFZRnE5d3pZVFFpdlRWQXZaRFhqMFRCWVV2WDlpZWowRzFia00zdVlobFNVRXlsTzJKRHZ2RjJEeFBwLTVjZw?oc=5": "2026-10-28T10:42:16+00:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MjBsOXE3X0otNVA1b2Rtd3RMRHNLenRBcjBfSmxzSFRvZS12bURGZ3NaVzZ3bFNZNUdwMXBSU2RrYTBwT0NKbWlwQkpGSHRLTXlhYVRvTkZjRS0xTGc?oc=5": "2026-10-28T10:42:16+00:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLM2RzQjA0NnhQU25FNnVYcEx2SndQdG5WYTRkN251Umx1bmpWOXdVbVJUamtvQ0ptRUt6Z2gtNUNSdzJQd2tIdndrNnVfSUR2ODhuWUtR?oc=5": "2026-10-28T10:42:16+00:00",
     "https://blog.naver.com/blu2sky7/224456427456": "2026-10-28T10:42:16+00:00",
@@ -416,7 +412,11 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE56MWRlS19RUzFFOXlROGJYOE5Mc05lOWZKM2pjc0JodkxZVHpiU1lOZ2pHSUtsazA0ZGZmTHo3TVdZOVMxREhTbzJNcDF1Qzg1MnlGclRZT2NpRTlYTjdNa2ZGV1V5NVpsZVlhcA?oc=5": "2026-12-20T13:12:31+00:00",
     "https://blog.naver.com/florian2102/224523882332": "2026-12-20T13:12:31+00:00",
     "https://blog.naver.com/cologne2002/224523703997": "2026-12-20T13:12:31+00:00",
-    "https://blog.naver.com/yooreader/224521724271": "2026-12-20T13:12:31+00:00"
+    "https://blog.naver.com/yooreader/224521724271": "2026-12-20T13:12:31+00:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQnJtRlFVcVNQcGZ2Ymh2S05VVTJ0R1hNWmFZdjBYdlc2WjRoVF9nR0NYRW1Ld2xCWjNZM3lEbTBaYnZCM3RaWmQzcXBYZi1US0VMMnpxeUs?oc=5": "2026-12-20T17:43:26+00:00",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BNGtZQ0k2SVJyU1BTbzZ0ejlSZG9wdTZsUE1MTU5KOWEtWVFNeXFubGpQT2tHSml2RTdNUFZYS05PemJnZ3lDRFVMOTUxbVR3dXc2elF3?oc=5": "2026-12-20T17:43:26+00:00",
+    "https://blog.naver.com/0__0_0_hyun_ji/224524353640": "2026-12-20T17:43:26+00:00",
+    "https://blog.naver.com/polo50333/224524409289": "2026-12-20T17:43:26+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -424,10 +424,10 @@
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
       "뮤지컬 해밀턴 내한 서울 1차 티켓오픈 11월 26일(목) 오후 2시 | 세종문화회관 가격·회차·예매처",
-      "해밀턴 내한공연 서울 티켓팅·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지",
-      "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연"
+      "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연",
+      "해밀턴 내한공연 서울 티켓팅·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지"
     ],
-    "checked_at": "2026-12-20T13:12:31.856922+00:00"
+    "checked_at": "2026-12-20T17:43:26.314392+00:00"
   },
   "consecutive_failures": 0
 }
