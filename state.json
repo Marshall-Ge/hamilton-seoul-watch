@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-20T01:47:19+00:00",
-  "last_success_at": "2026-12-20T01:47:19+00:00",
+  "last_check_at": "2026-12-20T13:12:31+00:00",
+  "last_success_at": "2026-12-20T13:12:31+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-19T17:14:15+00:00",
@@ -11,18 +11,12 @@
     "on_sale": "2026-12-19T17:14:15+00:00"
   },
   "stats": {
-    "runs": 106,
+    "runs": 107,
     "digests": 1,
     "alerts": 34,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bmtrc0ZLUFM5ZXZSaUU4cEhWQ01LOUZJMEhwYTVWaTdhb1ZCZkx4Ql9PeC1sNEtQdE1nbkVjazV6LTJvbG9mLTVZTU8wV3FiWnVTVzZpX2psTWZkbU1aOC1zdHJjSXFaVDVF?oc=5": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelBoMlVpWmJzZHM2ZWZEenJFeThzTVJrS1paNElmSENiUjZJWFN6aXhEcVRmS0laNnM2TU5laHh5c0pNTFRVZ0t4NEJfRDlrWU9XRXdtNnlYV2kwb3BRQ0t6R0dqX29FR3NMaVFkM0RMa2JhN05TakI3VTBObmdBOQ?oc=5": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xajNIRlZpQ0pVYTJTTGJ5ZWdGbFRjbXd4ME1RbmlxQXNnRTFkbm00SUNxeVBkX0VzaTJyeWlmZno0NTRzTXptcldVZ09PZEZyU1hXR25YR3YzUmJpS0dJN1lkaFU4UQ?oc=5": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wN1N3aXVmdFVNbFhqMmFyZkpTaHRRT3VYeWlGQ2hRaUVhUFJnaVJxMTZpd0w0VjYxRWdHNi16RUdHaWplVUhKN3gxdmpKdFA3OGw1aXpPWlBtQmpYQVlGQ0F1VmprUQ?oc=5": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KNmtOaU5SOWxBNmRDOWVxNXo0VHB5T3BjNUpSejd1OHFyS2l0TVgtS0N3SlhLcGRGd0tKbVdSRjdZbVlzR3ktVk9GMWZQalJHUlhzMGJLakRwUGJiU09JZk1B?oc=5": "2026-10-27T23:59:43+00:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cmVpQlhyNFZibjk0VllQQ3BUQld6MnF4YkgyVF9GcW5wZVNSQk00TWJVdldHUDRVc0dINW10RHVNakJxWTh1QkFRYURBMWRsem81S1pjaWpRNmtWTEwwMtIBeEFVX3lxTE9uUGNKeTNJYnAzUEZsM0VYWWh2WktyTW5ZdVFROERjSzREb3ZsY3ZJU1hUQXRyZzI3bGJhdHJtZDdVYUllS2xZSmpCVDFJMzVhd3B4bW5fUFlMZHdFeTg2Q3JqSERLYUlRUV9sTXhKTmwxTld5SDRvbg?oc=5": "2026-10-27T23:59:43+00:00",
     "https://cafe.naver.com/directwedding/9329420?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpcmVjdHdlZGRpbmciLCJhcnRpY2xlSWQiOjkzMjk0MjAsImlzc3VlZEF0IjoxNzkzMTQ1NTg3MzYzfQ.u3eaVv0ivpfNIpbdHDfcCxLFYL3jrjHffUziycJPibk": "2026-10-27T23:59:43+00:00",
     "https://blog.naver.com/rbngpw/224448407091": "2026-10-27T23:59:43+00:00",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jVjRDNmRoMjYzQnlVclBkNWZBbjFVSm5SUXU5elFEUUtGVnk5ZmdwV1MxYXV4WGFpWDZXRlN3cVlLSWFlQlZwZEVJa2tlREREa09tTQ?oc=5": "2026-10-28T10:42:16+00:00",
@@ -416,7 +410,13 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5aG1vQ2FZUnM5X242MFc5NlY1RE9IR1lySlI0OVE4T1FPcmMyaTR5NGVCdDZ5R1ZTU0dsLXoyR2lpRWQ1RGZ3em54TU9NSi1Gb3NYWjVDX3JnNEE3cDJuc3ZYZW9oSl9hZHdxNk9xbXY?oc=5": "2026-12-19T17:14:15+00:00",
     "https://blog.naver.com/hyuneuljung/224523318061": "2026-12-19T17:14:15+00:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByWGVlbXByOVJzZXpOaVY5cTU3dDN5LUpQOHkzZmhMOFhUV2M0Q1RGS29nS2lvMHBCb1haekhKQ29HejlNYXdTcmR3MlBNR1ZHU0t4ZElFSGl1QQ?oc=5": "2026-12-20T01:47:19+00:00",
-    "https://blog.naver.com/yjmj7875/224523556452": "2026-12-20T01:47:19+00:00"
+    "https://blog.naver.com/yjmj7875/224523556452": "2026-12-20T01:47:19+00:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PLW45d3g3V1gzU0dNa1FBN0xaZGhwVmRtc1JlaFdTekp4N2NaU0VZRWlhaFdTWjZlUzZjNGV4eDJCUE9mN2JpTUlDdjVsS1pIYWFES3hLaWx6Q3QwaHFiNkF3YjlwUG9DNjM3YmhRa1o?oc=5": "2026-12-20T13:12:31+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Kc1ZidTliMjZYb3owVDljOFAxN1owM2xtUGg5TWVncDdzd25GNG5CTUJpb0dubkZyeVdfcjctY3VGTW1IdkpEUVNoRVUzX21tUnNNaGRQRk5xdw?oc=5": "2026-12-20T13:12:31+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE56MWRlS19RUzFFOXlROGJYOE5Mc05lOWZKM2pjc0JodkxZVHpiU1lOZ2pHSUtsazA0ZGZmTHo3TVdZOVMxREhTbzJNcDF1Qzg1MnlGclRZT2NpRTlYTjdNa2ZGV1V5NVpsZVlhcA?oc=5": "2026-12-20T13:12:31+00:00",
+    "https://blog.naver.com/florian2102/224523882332": "2026-12-20T13:12:31+00:00",
+    "https://blog.naver.com/cologne2002/224523703997": "2026-12-20T13:12:31+00:00",
+    "https://blog.naver.com/yooreader/224521724271": "2026-12-20T13:12:31+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -427,7 +427,7 @@
       "해밀턴 내한공연 서울 티켓팅·가격·출연진! 뮤지컬 줄거리부터 예매 일정까지",
       "뮤지컬 < 해밀턴 > 부산 프리뷰 서울 1차 티켓팅 예매 일정 가격 줄거리 해외 내한공연"
     ],
-    "checked_at": "2026-12-20T01:47:19.494475+00:00"
+    "checked_at": "2026-12-20T13:12:31.856922+00:00"
   },
   "consecutive_failures": 0
 }
