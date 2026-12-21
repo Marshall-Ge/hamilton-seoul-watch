@@ -1,29 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-21T09:42:17+00:00",
-  "last_success_at": "2026-12-21T09:42:17+00:00",
+  "last_check_at": "2026-12-21T19:26:48+00:00",
+  "last_success_at": "2026-12-21T19:26:48+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-20T17:43:26+00:00",
+  "last_digest_at": "2026-12-21T19:26:48+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-20T17:43:26+00:00"
+    "on_sale": "2026-12-21T19:26:48+00:00"
   },
   "stats": {
-    "runs": 110,
+    "runs": 111,
     "digests": 1,
-    "alerts": 35,
+    "alerts": 36,
     "failures": 0
   },
   "seen": {
-    "https://cafe.naver.com/directwedding/9329420?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1zZWFyY2gtY2FmZS1wcg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiY2FmZVVybCI6ImRpcmVjdHdlZGRpbmciLCJhcnRpY2xlSWQiOjkzMjk0MjAsImlzc3VlZEF0IjoxNzkzMjM1ODM2NjY5fQ.F1h-lb047WUSeOmA5nPZV32gts0j0IzMiGodTmHjU6s": "2026-10-29T01:03:53+00:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80ekU3ajFUOU1JTVVReGFKYjg4S1ZJMjZiS0JULWVURUNwcWJkbWo0dExHcUhPaGZzTDVxcnFyOUhqMGJsNjZIbVlGckNVQXI1by0xWHg2RXNvUmlQWFNaOQ?oc=5": "2026-10-29T06:57:26+00:00",
-    "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNXFOcS1mbURJanhJT09NUWJZR2tBakExdlRGaEdELTVxTEVsWktsYjNfV28wVzZreE14QzRsRzc0TTFkd0tMWFoyRkl0algyN3dCeEtwUGw2amNUMnZfaVlSalRubTBiUVUwY1JsUi1nX2xhZDdkRzhfWTV4aGNQZ1FTQnYyd2xMVFNjenEyTDRUVjhYQjRyb3ZwUDM4ckI0ckNmdmg5MG84OHBreWllZmxmaFVzaGdMdy13NnpNN19HWUNzdHZtek05VjdkSHh5LUpjc3hUV2UwLTlqREJBY1FCTndtNTFMUlBKamcwWjZuOTVXSWJrd0l3d0d6czd2U3VQTHZLamZYTWF3amwwUlZneHhMSDJkNmtwQ2tkNV9YWVNld0dFSmM1NTd1QQ?oc=5": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/playingsimple/224457155114": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/doit1126/224457200908": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/todayscrypto/224456519014": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/thsnlove/224456567906": "2026-10-29T06:57:26+00:00",
     "https://blog.naver.com/e_co_no_my/224456980207": "2026-10-29T06:57:26+00:00",
     "https://www.youtube.com/watch?v=90bv_QqNSm0": "2026-10-29T06:57:26+00:00",
     "https://blog.naver.com/smog6666/224457179684": "2026-10-29T06:57:26+00:00",
@@ -416,18 +409,25 @@
     "https://blog.naver.com/eunni991/224525052956": "2026-12-21T09:42:17+00:00",
     "https://blog.naver.com/yumja88/224525128639": "2026-12-21T09:42:17+00:00",
     "https://blog.naver.com/hhhong-shi/224524616329": "2026-12-21T09:42:17+00:00",
-    "https://blog.naver.com/with_art_official/224525363908": "2026-12-21T09:42:17+00:00"
+    "https://blog.naver.com/with_art_official/224525363908": "2026-12-21T09:42:17+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WMHlBdlJIdjRjQmNwN1NVT1hUQ2N0d1RZMTdwYVREdzFYTXN4ZHR1ZnhTemx6aktPcmgtQjd4SzFlWDFEUzRiMzBBYllQUGxqcjZUUVAtbHhHM2hUMGMyZ2FTemVMS3NLbjhURQ?oc=5": "2026-12-21T19:26:48+00:00",
+    "https://blog.naver.com/luck407/224525860107?rvid=448359E3C96B476148B526AE0E820EF3DC32": "2026-12-21T19:26:48+00:00",
+    "https://www.econovill.com/news/articleView.html?idxno=761773": "2026-12-21T19:26:48+00:00",
+    "https://www.joongang.co.kr/article/25489164": "2026-12-21T19:26:48+00:00",
+    "https://www.news1.kr/life-culture/performance-exhibition/6392201": "2026-12-21T19:26:48+00:00",
+    "https://blog.naver.com/lsy1821/224525575777": "2026-12-21T19:26:48+00:00",
+    "https://blog.naver.com/recor_d0/224525456800": "2026-12-21T19:26:48+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈 , 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ....",
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
       "뮤지컬 해밀턴 내한 서울 1차 티켓오픈 11월 26일(목) 오후 2시 | 세종문화회관 가격·회차·예매처",
-      "해밀턴 뮤지컬 티켓 오픈 11월 26일, 부산 오전 11시·서울 오후 2시",
-      "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내"
+      "오늘(11/26) 티켓 오픈 ! 뮤지컬 〈 해밀턴 〉 내한공연 서울 1차·부산 프리뷰 예매처·가격·스페셜 티...."
     ],
-    "checked_at": "2026-12-21T09:42:17.680611+00:00"
+    "checked_at": "2026-12-21T19:26:48.076898+00:00"
   },
   "consecutive_failures": 0
 }
