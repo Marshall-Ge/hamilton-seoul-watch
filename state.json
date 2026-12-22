@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-21T19:26:48+00:00",
-  "last_success_at": "2026-12-21T19:26:48+00:00",
+  "last_check_at": "2026-12-22T01:41:48+00:00",
+  "last_success_at": "2026-12-22T01:41:48+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-21T19:26:48+00:00",
@@ -11,24 +11,12 @@
     "on_sale": "2026-12-21T19:26:48+00:00"
   },
   "stats": {
-    "runs": 111,
+    "runs": 112,
     "digests": 1,
     "alerts": 36,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/e_co_no_my/224456980207": "2026-10-29T06:57:26+00:00",
-    "https://www.youtube.com/watch?v=90bv_QqNSm0": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/smog6666/224457179684": "2026-10-29T06:57:26+00:00",
-    "https://hamiltonmusical.com/": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/cpr_107/224457121446": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/everday_pit-a-pat/224456424741": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/sinae0985/224456728494": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/framefrog/224456308118": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/masternacf/224456462949": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/dears_91/224455710883": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/rhkdtnr0925/224456524967": "2026-10-29T06:57:26+00:00",
-    "https://blog.naver.com/space_247/224456215893": "2026-10-29T06:57:26+00:00",
     "https://blog.naver.com/bomiwon63/224456570438": "2026-10-29T06:57:26+00:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZlZja0o4YUxMYTExczd3anplTVFPWUxUbE94Z053MTlpaGU0M1NGTXpnTTJTLVZ1RDJfa1M2SVVyYkJpMV9yUENzY1huWThCLU1FdVpkR1BGdw?oc=5": "2026-10-29T13:54:03+00:00",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tRjNaeHdYdUlTRk1mWlBRa2dHa1NjSmRFQjY3ZkxnQ2s4V1ZaWHgxRXljQWZwZzc3QW1uYjVmYXFlWjV0NU9XU254cEJGQmtfX2ZEaFpQdmRPVG8?oc=5": "2026-10-29T13:54:03+00:00",
@@ -416,18 +404,30 @@
     "https://www.joongang.co.kr/article/25489164": "2026-12-21T19:26:48+00:00",
     "https://www.news1.kr/life-culture/performance-exhibition/6392201": "2026-12-21T19:26:48+00:00",
     "https://blog.naver.com/lsy1821/224525575777": "2026-12-21T19:26:48+00:00",
-    "https://blog.naver.com/recor_d0/224525456800": "2026-12-21T19:26:48+00:00"
+    "https://blog.naver.com/recor_d0/224525456800": "2026-12-21T19:26:48+00:00",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pRXc2V1RpNTh3ZWk0bzRRbmZ5RHlneFZfYW9XcXlldlBJYzdFRk1HeENSSnJremtobm1Iak9WYXlSU3pOY3piVm9faWhIWFpBODJBSDRpa3pCM3hhUExQRV92VzQ?oc=5": "2026-12-22T01:41:48+00:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0RF9hUEx0QW85dElTVGxuVlVkcHpUeFp0U2VQZURJYThndk9JX2pGUGhNTU5UX1VuZi16LXdYMDFkQmFpdTBSNmd0MmJkeFJmN19ET0JDUWJpbE5NRTRyRHh0MjhpUQ?oc=5": "2026-12-22T01:41:48+00:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aRnBfUmlhbm8zTWlDSDFnUF9uOW5NMlRsVGpmUzllZ0xkdEZiVHBkajZrT0RFQ0JOS0g4dHpSbEc2eEh5Vk1LWEpTQVBSeWd2cFlXVjAwNFp1V3BhRVJvM3RDUVVnZWFmMW1UWmJR?oc=5": "2026-12-22T01:41:48+00:00",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaXpLbUdkbzg4RU5EdlhQZ1RkYTJ1Tks4ekRRZUt2TTZvNzdWVjAxbXU5Yk1QOHY4SjdSb0pTdnBQMmhQVXpxUUFrbkNpVmpOX0lWNFQyQjhLQUEwVTdraFFKSk9jMmxxNWIxQ3hpczY1S05lb09Kb1FTTVlheGhLb2JqYlZQWEFVVDRvVW45ekxLTjVnbDFyZW5OeFV1VTZvSjFJOVpPaXN3Nm5uYmhPZjktX092RlVNNGNEZzFjX3lveTdNNF8wTWxHeDZkaHhCdGZvUmZvNVBiclpoRjV4ZVVpM1p5NFFIbks5dWV0a0FsQ2Nla2tGSGhjUVpDWS1ONG9z?oc=5": "2026-12-22T01:41:48+00:00",
+    "https://www.news1.kr/life-culture/performance-exhibition/6394814": "2026-12-22T01:41:48+00:00",
+    "https://www.bntnews.co.kr/article/view/bnt202612220124": "2026-12-22T01:41:48+00:00",
+    "https://www.dailian.co.kr/news/view/1730287/?sc=Naver": "2026-12-22T01:41:48+00:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3789331": "2026-12-22T01:41:48+00:00",
+    "https://www.kmib.co.kr/article/20261220501200": "2026-12-22T01:41:48+00:00",
+    "https://www.kmib.co.kr/article/20261218500067": "2026-12-22T01:41:48+00:00",
+    "https://blog.naver.com/mirelly-/224525872972": "2026-12-22T01:41:48+00:00",
+    "https://blog.naver.com/rnrqn84/224525978511": "2026-12-22T01:41:48+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 〈 해밀턴 〉 내한 오늘 티켓 오픈 , 부산 프리뷰 11시 서울 1차 14시 회차 할인가 스페셜 티켓 ....",
-      "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
-      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "뮤지컬 해밀턴 내한 서울 1차 티켓오픈 11월 26일(목) 오후 2시 | 세종문화회관 가격·회차·예매처",
-      "오늘(11/26) 티켓 오픈 ! 뮤지컬 〈 해밀턴 〉 내한공연 서울 1차·부산 프리뷰 예매처·가격·스페셜 티...."
+      "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
+      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈",
+      "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
+      "월드 투어 첫 공연 연 '해밀턴'…서울 티켓 오픈 확정 - 국제뉴스",
+      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스"
     ],
-    "checked_at": "2026-12-21T19:26:48.076898+00:00"
+    "checked_at": "2026-12-22T01:41:48.173486+00:00"
   },
   "consecutive_failures": 0
 }
