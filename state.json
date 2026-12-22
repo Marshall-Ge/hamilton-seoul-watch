@@ -1,25 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-22T15:27:48+00:00",
-  "last_success_at": "2026-12-22T15:27:48+00:00",
+  "last_check_at": "2026-12-22T20:56:44+00:00",
+  "last_success_at": "2026-12-22T20:56:44+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-21T19:26:48+00:00",
+  "last_digest_at": "2026-12-22T20:56:44+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-21T19:26:48+00:00"
+    "on_sale": "2026-12-22T20:56:44+00:00"
   },
   "stats": {
-    "runs": 114,
+    "runs": 115,
     "digests": 1,
-    "alerts": 36,
+    "alerts": 37,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GaGp3bEd4WVZYS2xIcGVxdVEta3MwQndlVGt4ZG4xZEpoSXNwMG5ucUYwSFluaW1HSXlYZGtkbE1SUzVXUE16dDB4MF94cV8wUFRTY0NPVXEtTUFGemZuMy1wc2FJMkRmSVHSAW5BVV95cUxPTnpMTnVxeW05eGc1TmNaQnVtRlNDYWJqbXRBeDVKc2ZCVTNTaEV1ZktERXRkaEVWLTdWSHNzNUdhX3VnTVcwc1Y1NDNQcmtwdGZaakZ4MEtIOVRpLVBJQ0ZrZFkyOUhpcFl4TUI1Zw?oc=5": "2026-10-29T23:21:22+00:00",
-    "https://blog.naver.com/yiovo/224456284155": "2026-10-29T23:21:22+00:00",
-    "https://blog.naver.com/ppung11/224457929347": "2026-10-29T23:21:22+00:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZLVBQbkk3c1pBVDVlRFlUeWZxUHdnOVdsTXVmOW1nLTN4Z2FWakE4dndTUW5CZW9HLXR4TlNlYnN0d20wLUZCX2RLYVpGTUdtd0pTWndn?oc=5": "2026-10-30T08:58:58+00:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4RnlEaDU5SkoxTlpXVTRQSFNqTGM1U3N1aDM3T3d5ZGw1aGRoci1WWDEyM2pyc283MVYycXFmYWZtUDJCUWRwZ0FQZzhnemtPTXl1dHN4WUF4dGE4a2RTSElUTnkxWExl?oc=5": "2026-10-30T08:58:58+00:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GZ0hhc1JYNndDdGtyWE5vTzZ1Q3B6azZKQTlHT1lLQVcxWU94VlRpYnpTSThXZlZ3aEF5b2kyYkN3SVY2OUtJMDVIdzM1aHJjMEpuY3JERXRqX0dXeWtKSVdqTnNEdw?oc=5": "2026-10-30T08:58:58+00:00",
@@ -416,18 +413,21 @@
     "https://blog.naver.com/travellover761/224525571043": "2026-12-22T07:56:50+00:00",
     "https://blog.naver.com/nextnote87/224526340037": "2026-12-22T07:56:50+00:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tQTA3cnAwTDQwSWFUUzl3OHRWVE81ZGpmMzZqQW9nQ0c4VVZfMTJDS1NSX3d1NUEwQ2NpbjRjRF9MQUsxa2ZhUS1sa1JjOV91cW54cGNkWVh0ckZaZFZNZGE0LWpKNUxwbXhHUw?oc=5": "2026-12-22T15:27:48+00:00",
-    "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F12%2F22%2F543043.jpg&type=fface200_200&expire=2&refresh=true": "2026-12-22T15:27:48+00:00"
+    "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F5191%2F2026%2F12%2F22%2F543043.jpg&type=fface200_200&expire=2&refresh=true": "2026-12-22T15:27:48+00:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TZmVVUFZUcXgxNGFIbVh4Yy1FQ3drOWV1V1R5NjVwc29Mb3lmVnlSUmRGQ01TZGpqcGpDMEQ4Wlg1WXRqT285VWtVM21iQW1FQXRhLV9iYmtrX29YVm5tWHRfdGxPLXI4?oc=5": "2026-12-22T20:56:44+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR0pQLTdSbzlCaW1xOFBsMnNhcGtoLUpjSkNobTRHVldqZlU3SVQ3UEtCeWpCZzFTckFubUJUSkctbHhNM0daYTMyOVNSMExhTjYxazJPN2NvZW9TSDhENl9sNTlQWnlJTHZKMtIBcEFVX3lxTFBhWE83aUV3UXdLMkpWR2RtMzJfX0pQYWpXY3JPclNTRnZrWFhfZEYzNGxjTVB4NnlydGFoOEJpMFlTRzVGdmFHUTBkT3UzWjZfZUQxX2xDSzF4Qlphd1I2QkhEaVpRU0oyTEFCak9YVGY?oc=5": "2026-12-22T20:56:44+00:00",
+    "https://blog.naver.com/with_art_official/224526581639": "2026-12-22T20:56:44+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문",
       "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
-      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈",
-      "월드 투어 첫 공연 연 '해밀턴'…서울 티켓 오픈 확정 - 국제뉴스",
-      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스",
-      "‘해밀턴’, 서울 공연 30일 추가 티켓 오픈…내년 2~3월 공연 예매 - 싱글리스트"
+      "뮤지컬 ' 해밀턴 ', 30일 서울 공연 티켓 오픈",
+      "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
+      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈"
     ],
-    "checked_at": "2026-12-22T15:27:48.284199+00:00"
+    "checked_at": "2026-12-22T20:56:44.471978+00:00"
   },
   "consecutive_failures": 0
 }
