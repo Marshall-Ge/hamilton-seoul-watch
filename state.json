@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-23T06:44:08+00:00",
-  "last_success_at": "2026-12-23T06:44:08+00:00",
+  "last_check_at": "2026-12-23T14:23:19+00:00",
+  "last_success_at": "2026-12-23T14:23:19+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-22T20:56:44+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-22T20:56:44+00:00"
   },
   "stats": {
-    "runs": 116,
+    "runs": 117,
     "digests": 1,
     "alerts": 37,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/ayuda98/224458703002": "2026-10-30T08:58:58+00:00",
-    "https://www.seoul.co.kr/news/life/performance/2026/10/30/20261030500252?wlog_tag3=naver": "2026-10-30T08:58:58+00:00",
-    "http://www.beyondpost.co.kr/view.php?ud=202610301123006965d3244b4fed_30": "2026-10-30T08:58:58+00:00",
-    "https://www.slist.kr/news/articleView.html?idxno=777768": "2026-10-30T08:58:58+00:00",
     "https://www.fnnews.com/news/202610291608375638": "2026-10-30T08:58:58+00:00",
     "https://www.news1.kr/life-culture/performance-exhibition/6334088": "2026-10-30T08:58:58+00:00",
     "https://blog.naver.com/travel0202/224455428386": "2026-10-30T15:32:24+00:00",
@@ -416,18 +412,22 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOXlwOXVoamhIc3JjSGdnUDc5NW5wV3pkUHM3aUJ4SG5OUVpNRDNxNFdsdkdwdndTeVh6LWxISmdIWWpFal9nSzdOdkNvemxJX2VYdWhaWkhrMWEyTXdlQnliNEZMQlN0TzRVZks2VE1SZw?oc=5": "2026-12-23T06:44:08+00:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5Zl9aLWRSaW5OLTRvR05oamlaWUE2ZVJjSG9zVUNldmY2czF3ZWNQLU1USjg3SDBRQWM1bXZ1ZFdoM0ZUbWZhTWpTY01VeHVZWWtlaTlzS3Q4ODVDNGlXRzQzTGpLSUQwa1FDZQ?oc=5": "2026-12-23T06:44:08+00:00",
     "https://blog.naver.com/deeper9173/224527480999": "2026-12-23T06:44:08+00:00",
-    "https://blog.naver.com/ccnt_angel/224527438275": "2026-12-23T06:44:08+00:00"
+    "https://blog.naver.com/ccnt_angel/224527438275": "2026-12-23T06:44:08+00:00",
+    "https://www.econovill.com/news/articleView.html?idxno=762099": "2026-12-23T14:23:19+00:00",
+    "https://blog.naver.com/withinnews/224528573343": "2026-12-23T14:23:19+00:00",
+    "https://blog.naver.com/cielo_912/224527595528": "2026-12-23T14:23:19+00:00",
+    "https://blog.naver.com/picknsell-/224528312365": "2026-12-23T14:23:19+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "뮤지컬 해밀턴 2차 티켓오픈 , 30일 오후 2시 놓치면 또 기다려야 해요",
       "뮤지컬 ' 해밀턴 ', 30일 서울 공연 티켓 오픈",
       "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
       "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈",
-      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문",
-      "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안"
+      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문"
     ],
-    "checked_at": "2026-12-23T06:44:08.662708+00:00"
+    "checked_at": "2026-12-23T14:23:19.777396+00:00"
   },
   "consecutive_failures": 0
 }
