@@ -1,24 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-23T14:23:19+00:00",
-  "last_success_at": "2026-12-23T14:23:19+00:00",
+  "last_check_at": "2026-12-24T00:00:09+00:00",
+  "last_success_at": "2026-12-24T00:00:09+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-22T20:56:44+00:00",
+  "last_digest_at": "2026-12-24T00:00:09+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-22T20:56:44+00:00"
+    "on_sale": "2026-12-24T00:00:09+00:00"
   },
   "stats": {
-    "runs": 117,
+    "runs": 118,
     "digests": 1,
-    "alerts": 37,
+    "alerts": 38,
     "failures": 0
   },
   "seen": {
-    "https://www.fnnews.com/news/202610291608375638": "2026-10-30T08:58:58+00:00",
-    "https://www.news1.kr/life-culture/performance-exhibition/6334088": "2026-10-30T08:58:58+00:00",
     "https://blog.naver.com/travel0202/224455428386": "2026-10-30T15:32:24+00:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NUlFWa2VGVFBybzdjM1lTbVhydGRiN1NxTTF2bE12blI5YUFXOVhkbzZBTGprM2FRR0JPcXFUNUZ4cHcyejJxcVdaMno3NTI4b3phTThpVk9QZ0hac3dDeWRGTGVlcUJwZUpSedIBcEFVX3lxTE5uYnBUek5IYm44cl9NaHFuOUVZRVVVSVhzMGx1WDA3OTF5bnFJWG1YM0JWaUdPWTdQcFJERURQODU5RkhXdmhkdGlRa2pucVV5Wi05elhMRnlMbUJTTmJhQ01sQ1pXYnNfYjM5VFRPMUo?oc=5": "2026-10-31T08:53:17+00:00",
     "https://blog.naver.com/tiltedb/224459781264": "2026-10-31T08:53:17+00:00",
@@ -416,18 +414,20 @@
     "https://www.econovill.com/news/articleView.html?idxno=762099": "2026-12-23T14:23:19+00:00",
     "https://blog.naver.com/withinnews/224528573343": "2026-12-23T14:23:19+00:00",
     "https://blog.naver.com/cielo_912/224527595528": "2026-12-23T14:23:19+00:00",
-    "https://blog.naver.com/picknsell-/224528312365": "2026-12-23T14:23:19+00:00"
+    "https://blog.naver.com/picknsell-/224528312365": "2026-12-23T14:23:19+00:00",
+    "https://blog.naver.com/cardworld_/224528729545": "2026-12-24T00:00:09+00:00",
+    "https://blog.naver.com/wodn222/224528778793": "2026-12-24T00:00:09+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
       "뮤지컬 해밀턴 2차 티켓오픈 , 30일 오후 2시 놓치면 또 기다려야 해요",
-      "뮤지컬 ' 해밀턴 ', 30일 서울 공연 티켓 오픈",
-      "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
-      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈",
-      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문"
+      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문",
+      "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
+      "월드 투어 첫 공연 연 '해밀턴'…서울 티켓 오픈 확정 - 국제뉴스",
+      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스"
     ],
-    "checked_at": "2026-12-23T14:23:19.777396+00:00"
+    "checked_at": "2026-12-24T00:00:09.432949+00:00"
   },
   "consecutive_failures": 0
 }
