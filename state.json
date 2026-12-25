@@ -1,24 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-24T19:04:30+00:00",
-  "last_success_at": "2026-12-24T19:04:30+00:00",
+  "last_check_at": "2026-12-25T03:14:50+00:00",
+  "last_success_at": "2026-12-25T03:14:50+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-24T00:00:09+00:00",
+  "last_digest_at": "2026-12-25T03:14:50+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-24T00:00:09+00:00"
+    "on_sale": "2026-12-25T03:14:50+00:00"
   },
   "stats": {
-    "runs": 120,
+    "runs": 121,
     "digests": 1,
-    "alerts": 38,
+    "alerts": 39,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzdVJfZ2dDQU50SUh4ZGI4cFBSV0d2a1dLT1gzWlFqX1Z1cU5IQk8xZlViX0NXOUFtMXRZcVZubXRKMnZEd1RqMmtXZWc2MmhSeEcxajNhQnB4MHNh?oc=5": "2026-10-31T21:57:48+00:00",
-    "https://www.newsis.com/view/NISX20261030_0003847810": "2026-10-31T21:57:48+00:00",
     "https://blog.naver.com/gooutside/224461092849": "2026-11-01T06:48:42+00:00",
     "https://blog.naver.com/ouwang11/224460641403": "2026-11-01T06:48:42+00:00",
     "https://blog.naver.com/challenge_a/224461149938": "2026-11-01T06:48:42+00:00",
@@ -416,18 +414,20 @@
     "https://blog.naver.com/kjc1357/224529373057": "2026-12-24T12:28:19+00:00",
     "https://blog.naver.com/busan_moana/224529100978": "2026-12-24T12:28:19+00:00",
     "https://www.youtube.com/watch?v=TREV97eAEB4": "2026-12-24T12:28:19+00:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNtIBYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNg?oc=5": "2026-12-24T19:04:30+00:00"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNtIBYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNg?oc=5": "2026-12-24T19:04:30+00:00",
+    "https://blog.naver.com/code_88/224529585845": "2026-12-25T03:14:50+00:00",
+    "https://blog.naver.com/roruart/224529850745": "2026-12-25T03:14:50+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 해밀턴 내한공연 2차 티켓오픈｜세종문화회관 캐스팅 가격 자막 할인 주차 총정리",
+      "뮤지컬 해밀턴 내한공연 2차 티켓오픈 ｜세종문화회관 캐스팅 가격 자막 할인 주차 총정리",
       "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문",
-      "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
-      "월드 투어 첫 공연 연 '해밀턴'…서울 티켓 오픈 확정 - 국제뉴스",
-      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스"
+      "뮤지컬 ' 해밀턴 ', 30일 서울 공연 티켓 오픈",
+      "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
+      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈"
     ],
-    "checked_at": "2026-12-24T19:04:30.559297+00:00"
+    "checked_at": "2026-12-25T03:14:50.828513+00:00"
   },
   "consecutive_failures": 0
 }
