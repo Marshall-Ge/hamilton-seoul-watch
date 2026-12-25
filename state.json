@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-25T03:14:50+00:00",
-  "last_success_at": "2026-12-25T03:14:50+00:00",
+  "last_check_at": "2026-12-25T10:34:06+00:00",
+  "last_success_at": "2026-12-25T10:34:06+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-25T03:14:50+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-25T03:14:50+00:00"
   },
   "stats": {
-    "runs": 121,
+    "runs": 122,
     "digests": 1,
     "alerts": 39,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/gooutside/224461092849": "2026-11-01T06:48:42+00:00",
-    "https://blog.naver.com/ouwang11/224460641403": "2026-11-01T06:48:42+00:00",
-    "https://blog.naver.com/challenge_a/224461149938": "2026-11-01T06:48:42+00:00",
-    "https://blog.naver.com/ura2014_kjt/224460412176": "2026-11-01T06:48:42+00:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NX0R3S0hicDJhbkJWUGVxelNZMWJYeW1mOWJEUXVDZGdEdl9SMUtfVzU5YzZNOUZRVFFrc2Z0VzBLQ1R1b29OWDlEUDMwQzlQRUdLZW1NbUdibjhsX1BZTjVOb2piLWtYSDNOanpWVlg?oc=5": "2026-11-01T13:50:07+00:00",
     "https://blog.naver.com/mimature/224461241607": "2026-11-01T13:50:07+00:00",
     "https://blog.naver.com/todaybaekseo/224461368517": "2026-11-01T13:50:07+00:00",
@@ -416,18 +412,22 @@
     "https://www.youtube.com/watch?v=TREV97eAEB4": "2026-12-24T12:28:19+00:00",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNtIBYEFVX3lxTFA0dVJHT1lMTFRpOW5lVWI3a0VJNzRGZW11UUdkaUZReklXX0d4M01WSmpWZXVfNlhIR0N4V3hHb051MmphT3pWd1VBTmJaRGhoNkREUGRwNENrT3FVbzczNg?oc=5": "2026-12-24T19:04:30+00:00",
     "https://blog.naver.com/code_88/224529585845": "2026-12-25T03:14:50+00:00",
-    "https://blog.naver.com/roruart/224529850745": "2026-12-25T03:14:50+00:00"
+    "https://blog.naver.com/roruart/224529850745": "2026-12-25T03:14:50+00:00",
+    "https://blog.naver.com/miz123/224530338522": "2026-12-25T10:34:06+00:00",
+    "https://blog.naver.com/yukiapple323/224530316641": "2026-12-25T10:34:06+00:00",
+    "https://blog.naver.com/rolo_onair/224530246273": "2026-12-25T10:34:06+00:00",
+    "https://blog.naver.com/trendy8894/224530121639": "2026-12-25T10:34:06+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 해밀턴 내한공연 2차 티켓오픈 ｜세종문화회관 캐스팅 가격 자막 할인 주차 총정리",
-      "뮤지컬 ‘해밀턴’, 30일 서울 공연 티켓 오픈 - 한국금융경제신문",
       "뮤지컬 ' 해밀턴 ', 30일 서울 공연 티켓 오픈",
       "월드 투어 첫 공연 연 ' 해밀턴 '…서울 티켓 오픈 확정",
-      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈"
+      "뮤지컬 ' 해밀턴 ', 폭발적 반응 속 30일 서울 티켓 오픈",
+      "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
+      "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰"
     ],
-    "checked_at": "2026-12-25T03:14:50.828513+00:00"
+    "checked_at": "2026-12-25T10:34:06.171126+00:00"
   },
   "consecutive_failures": 0
 }
