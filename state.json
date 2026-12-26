@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-26T08:29:57+00:00",
-  "last_success_at": "2026-12-26T08:29:57+00:00",
+  "last_check_at": "2026-12-26T15:05:19+00:00",
+  "last_success_at": "2026-12-26T15:05:19+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-26T08:29:57+00:00",
@@ -11,15 +11,12 @@
     "on_sale": "2026-12-26T08:29:57+00:00"
   },
   "stats": {
-    "runs": 125,
+    "runs": 126,
     "digests": 1,
     "alerts": 40,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUC1WczhNaUwwYkZla3VSZm9Td09QeDI0bklvdTBidTVkS1hYQmliMEtodnoyakthSmRMekVoR0NtYzlhYkowZm92LUpXa21TM3E3VUg3Xzg1RWlmUVVVb19fY09JZFJYSXZseWJFcHM?oc=5": "2026-11-02T08:12:58+00:00",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kb0Jjc3d2WGt6dlJLdGN2ZjhocHpmTVNBVklSZUdZMTZpWGcwQUFVR2Y5VkpqZWw5eUJlb005ZVl0NkwxRnZBMDRjcDRPd1Q0N1JiNg?oc=5": "2026-11-02T18:20:13+00:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45TW54YWZPQlBBemx0UE1kVVp3TjNrX0pEVkotekdSOHV2NjZaNk9CYXBfVGpWbEl1MWpLZGdHNzgyQ1hJLXAweTRsZF85cFk2cVBR?oc=5": "2026-11-02T18:20:13+00:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OekxOdXF5bTl4ZzVOY1pCdW1GU0NhYmptdEF4NUpzZkJVM1NoRXVmS0RFdGRoRVYtN1ZIc3M1R2FfdWdNVzBzVjU0M1Bya3B0ZlpqRngwS0g5VGktUElDRmtkWTI5SGlwWXhNQjVn0gFuQVVfeXFMT056TE51cXltOXhnNU5jWkJ1bUZTQ2Fiam10QXg1SnNmQlUzU2hFdWZLREV0ZGhFVi03VkhzczVHYV91Z01XMHNWNTQzUHJrcHRmWmpGeDBLSDlUaS1QSUNGa2RZMjlIaXBZeE1CNWc?oc=5": "2026-11-02T18:20:13+00:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpTzR0M1ZWcEJkODIxNTBzTTFUUE1BcjlwLXBpTldsNkFaTE5nV3p4TGdMcHRBeVBuRTRLR1h6eWpiZjY3TWdEa0J1aFFJcW5WdVBNZHdWOUlxM0RScHZ6cU1B?oc=5": "2026-11-02T18:20:13+00:00",
     "https://blog.naver.com/newsmans_/224462269026": "2026-11-02T18:20:13+00:00",
@@ -416,7 +413,10 @@
     "https://blog.naver.com/trendy8894/224530121639": "2026-12-25T10:34:06+00:00",
     "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2026-12-25T17:21:14+00:00",
     "https://www.econovill.com/news/articleView.html?idxno=761951": "2026-12-26T02:03:00+00:00",
-    "https://blog.naver.com/eunpiri715/224527919641": "2026-12-26T02:03:00+00:00"
+    "https://blog.naver.com/eunpiri715/224527919641": "2026-12-26T02:03:00+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aTXEyUlBrMEhsQ2Yybl9YUGo2SmI1bVBtZGZKT2VBVmhPdDZHZElQeGo1T1VHZk1tcmoycnJfenJ5a21adkFoZkhEaEgtUWtsRlJCc2tEZ3hwM03SAWBBVV95cUxOMk1PR0ppenRsWDRHV1NsMzJ3RlhmQUlRVEVUNTBhdmZrcnlja0lQYWRVVGJTMHprbFdXZEVhemJsWVpBMkpPZjZVNnp4Y1BJT0NVOURYaG1XaGh6QUNSM2w?oc=5": "2026-12-26T15:05:19+00:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MT05fQzkxb183NEM2Q3NTSG16ZWthVkxCU2hseFVJc2c1R0h4VFBZZjF6QXl5NGNVSjRZbWMzREVjLUJpT2FQb3dvMGlHSkFCR1Z3dHVzWGhoUVRjbEN0V9IBeEFVX3lxTFAzRnluMUlGdmpwY1d0SDk2Vlg2eEFiZFR0ek8taHlzcERlV0tsSWIxTjhBN0s1NDllMEZidDNPTDh2UHZmUnpZRi1PR1lWdWRlakdQY1RUYjkzVTh3cDBmZjZtZnhsWVRIelBCck5uNDAtUi11RXlZRw?oc=5": "2026-12-26T15:05:19+00:00",
+    "https://www.econovill.com/news/articleView.html?idxno=762298": "2026-12-26T15:05:19+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -427,7 +427,7 @@
       "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈 ! 12/30(수) 14시 일반 예매·12/29 선예매·좌석 가격·취소 규정....",
       "브로드웨이 최고의 화제작 서울상륙] 뮤지컬 < 해밀턴 > 서울 공연 예매 12월 30일부터 티켓 오픈"
     ],
-    "checked_at": "2026-12-26T08:29:57.776419+00:00"
+    "checked_at": "2026-12-26T15:05:19.868306+00:00"
   },
   "consecutive_failures": 0
 }
