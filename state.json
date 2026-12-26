@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-25T17:21:14+00:00",
-  "last_success_at": "2026-12-25T17:21:14+00:00",
+  "last_check_at": "2026-12-26T02:03:00+00:00",
+  "last_success_at": "2026-12-26T02:03:00+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-25T03:14:50+00:00",
@@ -11,14 +11,12 @@
     "on_sale": "2026-12-25T03:14:50+00:00"
   },
   "stats": {
-    "runs": 123,
+    "runs": 124,
     "digests": 1,
     "alerts": 39,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/mimature/224461241607": "2026-11-01T13:50:07+00:00",
-    "https://blog.naver.com/todaybaekseo/224461368517": "2026-11-01T13:50:07+00:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUC1WczhNaUwwYkZla3VSZm9Td09QeDI0bklvdTBidTVkS1hYQmliMEtodnoyakthSmRMekVoR0NtYzlhYkowZm92LUpXa21TM3E3VUg3Xzg1RWlmUVVVb19fY09JZFJYSXZseWJFcHM?oc=5": "2026-11-02T08:12:58+00:00",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kb0Jjc3d2WGt6dlJLdGN2ZjhocHpmTVNBVklSZUdZMTZpWGcwQUFVR2Y5VkpqZWw5eUJlb005ZVl0NkwxRnZBMDRjcDRPd1Q0N1JiNg?oc=5": "2026-11-02T18:20:13+00:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45TW54YWZPQlBBemx0UE1kVVp3TjNrX0pEVkotekdSOHV2NjZaNk9CYXBfVGpWbEl1MWpLZGdHNzgyQ1hJLXAweTRsZF85cFk2cVBR?oc=5": "2026-11-02T18:20:13+00:00",
@@ -416,7 +414,9 @@
     "https://blog.naver.com/yukiapple323/224530316641": "2026-12-25T10:34:06+00:00",
     "https://blog.naver.com/rolo_onair/224530246273": "2026-12-25T10:34:06+00:00",
     "https://blog.naver.com/trendy8894/224530121639": "2026-12-25T10:34:06+00:00",
-    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2026-12-25T17:21:14+00:00"
+    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2026-12-25T17:21:14+00:00",
+    "https://www.econovill.com/news/articleView.html?idxno=761951": "2026-12-26T02:03:00+00:00",
+    "https://blog.naver.com/eunpiri715/224527919641": "2026-12-26T02:03:00+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
@@ -424,10 +424,10 @@
       "토니상 11관왕 ‘해밀턴’, 내년 1월 서울 상륙…오는 30일 티켓 예매 시작 - 데일리안",
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
       "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "해밀턴 티켓팅 12월 30일 오후 2시인데.. 뉴스레터 멤버십은 하루 먼저 사요 (서울 2월 11일~3월 1일, 2....",
-      "세계가 열광한 뮤지컬 '해밀턴' 내한, 한국에서도 폭발적인 반응! 서울 공연 12월 30일(수) 티켓 오픈 확정! - 서울자치신문"
+      "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈 ! 12/30(수) 14시 일반 예매·12/29 선예매·좌석 가격·취소 규정....",
+      "해밀턴 티켓팅 12월 30일 오후 2시인데.. 뉴스레터 멤버십은 하루 먼저 사요 (서울 2월 11일~3월 1일, 2...."
     ],
-    "checked_at": "2026-12-25T17:21:14.913202+00:00"
+    "checked_at": "2026-12-26T02:03:00.719805+00:00"
   },
   "consecutive_failures": 0
 }
