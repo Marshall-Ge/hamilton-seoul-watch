@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-29T11:38:03+00:00",
-  "last_success_at": "2026-12-29T11:38:03+00:00",
+  "last_check_at": "2026-12-29T19:04:44+00:00",
+  "last_success_at": "2026-12-29T19:04:44+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-28T21:11:25+00:00",
@@ -11,16 +11,12 @@
     "on_sale": "2026-12-28T21:11:25+00:00"
   },
   "stats": {
-    "runs": 134,
+    "runs": 135,
     "digests": 1,
     "alerts": 42,
     "failures": 0
   },
   "seen": {
-    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%22LOW_QUALITY_LEVEL_3%22%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=F63A32535DCF1259AFF8D0D35E98EA296CC1&serviceType=CLIP": "2026-11-05T08:30:43+00:00",
-    "https://blog.naver.com/newsmans_/224465695310": "2026-11-05T08:30:43+00:00",
-    "https://blog.naver.com/heeyeon2__/224466175241": "2026-11-05T08:30:43+00:00",
-    "https://blog.naver.com/wedding-kjh/224466175557": "2026-11-05T08:30:43+00:00",
     "https://blog.naver.com/jjjun_zero/224466413171": "2026-11-05T16:40:47+00:00",
     "https://blog.naver.com/gomi1212_/224466450423": "2026-11-05T16:40:47+00:00",
     "https://blog.naver.com/kwangnye_zip/224466376904": "2026-11-05T16:40:47+00:00",
@@ -416,18 +412,22 @@
     "https://blog.naver.com/framefrog/224533627574": "2026-12-29T11:38:03+00:00",
     "https://blog.naver.com/alfwlqah/224534508095": "2026-12-29T11:38:03+00:00",
     "https://blog.naver.com/ccnt_angel/224532995365": "2026-12-29T11:38:03+00:00",
-    "https://blog.naver.com/syk2792/224531349663": "2026-12-29T11:38:03+00:00"
+    "https://blog.naver.com/syk2792/224531349663": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/issuespark/224534951925": "2026-12-29T19:04:44+00:00",
+    "https://blog.naver.com/marpoey/224534016639": "2026-12-29T19:04:44+00:00",
+    "https://blog.naver.com/zofldls/224534615468": "2026-12-29T19:04:44+00:00",
+    "https://blog.naver.com/pickive/224534147317": "2026-12-29T19:04:44+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "뮤지컬 해밀턴 내한공연 서울 2차 티켓오픈 | 선예매 일반예매 일정 가격 총정리",
       "뮤지컬 해밀턴 서울 내한 2차 티켓오픈 좌석배치도",
-      "뮤지컬 해밀턴 내한공연 서울 2차 티켓오픈 예매정보 총정리",
-      "뮤지컬 해밀턴 서울 2차 티켓팅 \"오픈·가격·출연진\"",
-      "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
-      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내"
+      "해밀턴 티켓 오픈 12/30 오후 2시, 좌석별 가격은?",
+      "해밀턴 2차 티켓오픈 12월 30일 14시｜23회차· 예매 처마다 다른 취소 수수료",
+      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지"
     ],
-    "checked_at": "2026-12-29T11:38:03.428265+00:00"
+    "checked_at": "2026-12-29T19:04:44.921291+00:00"
   },
   "consecutive_failures": 0
 }
