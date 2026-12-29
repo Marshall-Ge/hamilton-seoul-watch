@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-29T03:40:36+00:00",
-  "last_success_at": "2026-12-29T03:40:36+00:00",
+  "last_check_at": "2026-12-29T11:38:03+00:00",
+  "last_success_at": "2026-12-29T11:38:03+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-28T21:11:25+00:00",
@@ -11,20 +11,12 @@
     "on_sale": "2026-12-28T21:11:25+00:00"
   },
   "stats": {
-    "runs": 133,
+    "runs": 134,
     "digests": 1,
     "alerts": 42,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9La2pPbGY3cWltZllCY1drRUpsY2JTMktDa2hlWFByempTc2RXaEtkdUZubW5OV0ZmQkxPQm1KWE94TTNhMDlCejB5eUVleG1mVC1vUFZXeU5rQVBCZnBXOExOQWVEOWNXdGI3ZFR3?oc=5": "2026-11-04T15:42:39+00:00",
-    "https://blog.naver.com/sseryuni/224464927668": "2026-11-04T15:42:39+00:00",
-    "https://blog.naver.com/doctorkorea/224465276551": "2026-11-04T15:42:39+00:00",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2aW93c2RySWZ3TWJrSWlkVEFYMVdRekkwSWpNZ2pDUk1jRnhwaTE2amlOdUEwLXVsdmhCMkV5MW5YaFZQeVJ0SElQVkdjbFJVTFh1cFgyQjJuWURQcHFXLWEwbmRUS0FjcUlaSmlVUklCZXkzOVFJQk5qVlY?oc=5": "2026-11-05T01:41:11+00:00",
-    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%22LOW_QUALITY_LEVEL_3%22%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=F63A32535DCF1259AFF8D0D35E98EA296CC1&serviceType=CLIP": "2026-11-05T01:41:11+00:00",
-    "https://blog.naver.com/where_welive/224464397346": "2026-11-05T01:41:11+00:00",
-    "https://blog.naver.com/judaright/224464585168": "2026-11-05T01:41:11+00:00",
-    "https://blog.naver.com/serese82/224464472684": "2026-11-05T01:41:11+00:00",
     "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%22LOW_QUALITY_LEVEL_3%22%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=F63A32535DCF1259AFF8D0D35E98EA296CC1&serviceType=CLIP": "2026-11-05T08:30:43+00:00",
     "https://blog.naver.com/newsmans_/224465695310": "2026-11-05T08:30:43+00:00",
     "https://blog.naver.com/heeyeon2__/224466175241": "2026-11-05T08:30:43+00:00",
@@ -416,18 +408,26 @@
     "https://blog.naver.com/ymillall/224533077725": "2026-12-28T21:11:25+00:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xakNSRTNkQ3pmcXIxSDAtZlR4bVZrOC16Q2xPblJ5NDVFR3dLV2FzajJ4b0s4ZWQxQnpOTmxoR25Ra3VhTE55TndPQlV2dFJvRkt4QUkwWlR3RXlZSTBSSGdYUnBQLUNra1E?oc=5": "2026-12-29T03:40:36+00:00",
     "https://m.naver.com/shorts/?blogId=young_haru&docNo=17467113&mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%221%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22location%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=8B66B6558B592A10B1D881E760F310062BC7&serviceType=MOMENT": "2026-12-29T03:40:36+00:00",
-    "https://blog.naver.com/susu___su/224533375636": "2026-12-29T03:40:36+00:00"
+    "https://blog.naver.com/susu___su/224533375636": "2026-12-29T03:40:36+00:00",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43MmJZY3k1bEtfaUY5aHc2TmwyeFF1bDNpQjAyT1lCVVpTTFYxUXB3VGwtenZyY1ZrSWJwWUF3djlKVHlJY0FZcC1UMA?oc=5": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/itspec90/224534689390": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/dandi_0829/224534787920": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/namnaraum/224535262530": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/framefrog/224533627574": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/alfwlqah/224534508095": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/ccnt_angel/224532995365": "2026-12-29T11:38:03+00:00",
+    "https://blog.naver.com/syk2792/224531349663": "2026-12-29T11:38:03+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "뮤지컬 해밀턴 서울 내한 2차 티켓오픈 좌석배치도",
+      "뮤지컬 해밀턴 내한공연 서울 2차 티켓오픈 예매정보 총정리",
+      "뮤지컬 해밀턴 서울 2차 티켓팅 \"오픈·가격·출연진\"",
       "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
-      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내",
-      "뮤지컬 '해밀턴' 서울 2차 티켓 오픈 30일 오후 2시…2월 11일~3월 1일 - 유스연합",
-      "해밀턴 티켓팅 12월 30일 오후 2시인데.. 뉴스레터 멤버십은 하루 먼저 사요 (서울 2월 11일~3월 1일, 2....",
-      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스"
+      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-29T03:40:36.368323+00:00"
+    "checked_at": "2026-12-29T11:38:03.428265+00:00"
   },
   "consecutive_failures": 0
 }
