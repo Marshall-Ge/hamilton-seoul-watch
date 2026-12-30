@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-30T00:22:54+00:00",
-  "last_success_at": "2026-12-30T00:22:54+00:00",
+  "last_check_at": "2026-12-30T06:53:16+00:00",
+  "last_success_at": "2026-12-30T06:53:16+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2026-12-30T00:22:54+00:00",
@@ -11,17 +11,12 @@
     "on_sale": "2026-12-30T00:22:54+00:00"
   },
   "stats": {
-    "runs": 136,
+    "runs": 137,
     "digests": 1,
     "alerts": 43,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/gomi1212_/224466450423": "2026-11-05T16:40:47+00:00",
-    "https://blog.naver.com/kwangnye_zip/224466376904": "2026-11-05T16:40:47+00:00",
-    "https://blog.naver.com/syeon_unni/224466243667": "2026-11-05T16:40:47+00:00",
-    "https://blog.naver.com/sonpum_life/224465928450": "2026-11-06T02:30:22+00:00",
-    "https://www.sejongpac.or.kr/portal/bbs/B0000049/view.do?nttId=50258&menuNo=200440&pageIndex=1": "2026-11-19T20:55:45+00:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YWVFCa0gyNVhBVTZGeUQ1M0NEY0YyVzVlRmtfUU9OR29CUXpBSXltSm83dE4xaV9nVEdwZHhUU2VKM1RwT0xoOHY3MVdOajFXREdHVjhDekN3d3lzRWc?oc=5": "2026-11-19T20:55:45+00:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSV9mTDBfU3VxaUxfWWVzYUdVbzZXZUx6S1VlenFEMWFNU2VCZmc4bWNpbGZGbWtDOE9KcnlRN0lpTGVpWEFRbGRzOHVBcXh4dmFoOXNjd3JzUjhlVzRtMFBn?oc=5": "2026-11-19T20:55:45+00:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2RE5rRGtXTDZIZWtneVBJR2JQN0lxcFU4VmhVd0U5Um1HSnkxM3JHTUNlX3FsdU13R2doZjlMV1pORTdJMF9ocEJGSUlCajJEcERzSk9OUFc?oc=5": "2026-11-19T20:55:45+00:00",
@@ -416,18 +411,23 @@
     "https://blog.naver.com/marpoey/224534016639": "2026-12-29T19:04:44+00:00",
     "https://blog.naver.com/zofldls/224534615468": "2026-12-29T19:04:44+00:00",
     "https://blog.naver.com/pickive/224534147317": "2026-12-29T19:04:44+00:00",
-    "https://blog.naver.com/sundry_fan/224535674555": "2026-12-30T00:22:54+00:00"
+    "https://blog.naver.com/sundry_fan/224535674555": "2026-12-30T00:22:54+00:00",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tSXJIV1czTlkzZ3JRd3lqZU9obFplYmxlN1I5b1lGeTA1c1ZqdlB4OEFmOEp5SXdSckJlU0ZuZlN4REMtVUozenRMTVgwcVdsYjhDVA?oc=5": "2026-12-30T06:53:16+00:00",
+    "https://blog.naver.com/heeyeon2__/224534955852": "2026-12-30T06:53:16+00:00",
+    "https://blog.naver.com/kymals7/224534971013": "2026-12-30T06:53:16+00:00",
+    "https://blog.naver.com/blueyanggaeng2/224534311514": "2026-12-30T06:53:16+00:00",
+    "https://blog.naver.com/bizlab0510/224536150503": "2026-12-30T06:53:16+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "해밀턴 2차 티켓오픈 12월 30일 14시｜23회차·예매처마다 다른 취소 수수료",
-      "뮤지컬 해밀턴 내한공연 서울 2차 티켓오픈 | 선예매 일반예매 일정 가격 총정리",
-      "해밀턴 티켓 오픈 12/30 오후 2시, 좌석별 가격은?",
-      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지",
-      "해밀턴 2차 티켓오픈 12월 30일 오후 2시, 서울 2월 11일~3월 1일·좌석 가격"
+      "해밀턴 2차 티켓팅, 12월 30일 오후 2시에 열리는 공연은?",
+      "해밀턴 2차 티켓오픈 12월 30일 14시｜23회차· 예매 처마다 다른 취소 수수료",
+      "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내",
+      "뮤지컬 ‘해밀턴’ 한국 초연…11월 26일 서울·부산 티켓 오픈 - ER 이코노믹리뷰",
+      "뮤지컬 <해밀턴> 내한공연–서울 1차 티켓오픈 안내"
     ],
-    "checked_at": "2026-12-30T00:22:54.237871+00:00"
+    "checked_at": "2026-12-30T06:53:16.555054+00:00"
   },
   "consecutive_failures": 0
 }
