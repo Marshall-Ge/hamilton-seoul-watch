@@ -1,25 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-30T20:54:30+00:00",
-  "last_success_at": "2026-12-30T20:54:30+00:00",
+  "last_check_at": "2026-12-31T01:23:17+00:00",
+  "last_success_at": "2026-12-31T01:23:17+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-30T00:22:54+00:00",
+  "last_digest_at": "2026-12-31T01:23:17+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-30T00:22:54+00:00"
+    "on_sale": "2026-12-31T01:23:17+00:00"
   },
   "stats": {
-    "runs": 139,
+    "runs": 140,
     "digests": 1,
-    "alerts": 43,
+    "alerts": 44,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/33o0o33/224481252697": "2026-11-19T20:55:45+00:00",
-    "https://m.ticket.yes24.com/Notice/18754": "2026-11-19T20:55:45+00:00",
-    "https://blog.naver.com/musediet/224468919094": "2026-11-19T20:55:45+00:00",
     "https://blog.naver.com/woobbbnn/224481857816": "2026-11-19T20:55:45+00:00",
     "https://blog.naver.com/hotstory_now/224480543415": "2026-11-19T20:55:45+00:00",
     "https://blog.naver.com/djeon0011/224468699736": "2026-11-19T20:55:45+00:00",
@@ -416,18 +413,21 @@
     "https://m.naver.com/shorts?serviceType=MOMENT&mediaType=VOD&seedMediaId=3851BD51E3F7E0A69953A43F25F4E34AE9C3&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22MpBoW4NCJtbo8o0_qaM0%22%2C%22open%22%3Atrue%7D": "2026-12-30T14:44:58+00:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFUWNtMFZqUERrRXdhSlpzZnl1U1l1N1FaOWoyclRoNVNZLVJldE9jNmtidHV3UkVKX3FobnhKX3NvS0U4c3phUDVsblNhdDJVc2FUUy12cUktQQ?oc=5": "2026-12-30T20:54:30+00:00",
     "https://blog.naver.com/moneyke/224535291535": "2026-12-30T20:54:30+00:00",
-    "https://blog.naver.com/gongyeonmoa/224536636234": "2026-12-30T20:54:30+00:00"
+    "https://blog.naver.com/gongyeonmoa/224536636234": "2026-12-30T20:54:30+00:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NOGZQM19vX3VoclpjYUlhVUtXZDh4MVVvTTlBV3U2dV9fRkNIdWZaWHF0Z1lHc2dBaHozTmR2Z3RqclFlbjcwMjFSOG5KNmk4enJVd0lYemtWaDFHbGtMa2F6NFJRQTM5cTY2Mg?oc=5": "2026-12-31T01:23:17+00:00",
+    "https://blog.naver.com/opera_insight/224534408388": "2026-12-31T01:23:17+00:00",
+    "https://blog.naver.com/shoong_official/224536206104": "2026-12-31T01:23:17+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
+      "[오늘 2차 티켓 오픈 ] 뮤지컬 해밀턴 내한공연 (세종문화회관 대극장)",
       "1월 뮤지컬 추천, 해밀턴 서울 티켓오픈 12.30(수) 14:00·모차르트·우영우·클래식·워더링하이츠 일....",
-      "해밀턴 티켓 오픈 12/30 오후 2시, 좌석별 가격은?",
       "뮤지컬 해밀턴 서울 내한 2차 티켓오픈 좌석배치도",
-      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지",
-      "해밀턴 2차 티켓오픈 12월 30일 오후 2시, VIP석 22만 원"
+      "해밀턴 2차 티켓오픈 12월 30일 오후 2시, 서울 2월 11일~3월 1일·좌석 가격",
+      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지"
     ],
-    "checked_at": "2026-12-30T20:54:30.030891+00:00"
+    "checked_at": "2026-12-31T01:23:17.020511+00:00"
   },
   "consecutive_failures": 0
 }
