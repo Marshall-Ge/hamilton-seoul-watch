@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2027-01-01T09:46:59+00:00",
-  "last_success_at": "2027-01-01T09:46:59+00:00",
+  "last_check_at": "2027-01-01T17:45:53+00:00",
+  "last_success_at": "2027-01-01T17:45:53+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2027-01-01T02:14:42+00:00",
@@ -11,18 +11,12 @@
     "on_sale": "2027-01-01T02:14:42+00:00"
   },
   "stats": {
-    "runs": 144,
+    "runs": 145,
     "digests": 1,
     "alerts": 45,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/jiness38/224487285151": "2026-11-22T19:30:28+00:00",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTeUJVZVFNZ3daclZrWDZTSmIwLXpwcmtMTDZLdWxCSldYcWdyeGpWeEtOSVFzQURwVlA3ODNGeXRWaE5ReFkyamhMSUphQXVrbUJKYXJXVTZNMWvSAWBBVV95cUxNQUI1NkxQZE9mbmFxVzRPQ3BWbzRTeVBxR0FqNXZMbnRqRnMzdnM2WVBfUUJjcDluM2VnOFZ6UU40VkxnZ0JyWXZDR3JvNVpDSTBiSWhDWkthT3B3aXdQU3U?oc=5": "2026-11-23T00:25:08+00:00",
-    "https://blog.naver.com/supseong24/224487779298": "2026-11-23T00:25:08+00:00",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DYXE5MmlvVFcwVFZkSm9vSE02RUhpZWFVZE5Vb2pxNzQwdE5xQmdfSWdSZ1RvZWlrY0lBbVRsdWR6cUtXT3pTamdIVE1vZVI3Yzg0WFB4OFR4cGZ3ajFwQ3pSek5SN2p1aDk2cnRCMWJjS090?oc=5": "2026-11-23T07:56:23+00:00",
-    "https://nol.yanolja.com/ticket/products/26015650": "2026-11-23T07:56:23+00:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95UnBsbHR2a29UWk5GbXQ2azBtLXZqZjlfMDBjNVV0QVJMSDBXVHNQWjhxcFIyM2JmX2o2OWpRektaVFlOekIwa0ZrMlpuSUhvOTIzdzI1Qm1ESXFfSzFBemxCazNkb0JB?oc=5": "2026-11-23T19:40:44+00:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRHRhREprajNtSnBsVWVFSnJ1UndEMFNnTzhlR3ZHWlRUak12QlByTWZVbHM1Z01aVjdSZXhsME5kX29CZVMyZk9JSUhNbkQ2cGF0bG5RcldfWDI3OEstejJSc25rbzEya0Rv0gFrQVVfeXFMTUhEdGFESmtqM21KcGxVZUVKcnVSd0QwU2dPOGVHdkdaVFRqTXZCUHJNZlVsczVnTVpWN1JleGwwTmRfb0JlUzJmT0lJSE1uRDZwYXRsblFyV19YMjc4Sy16MlJzbmtvMTJrRG8?oc=5": "2026-11-23T19:40:44+00:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdWdRSURLWG5lempmV2w4Ym9ubVVQUldHTDV2Zmp4YVU0S0lkQ0tTTTFObGw4ZF9NN1BoVzBBM1FSZm5yMFkxdFBRUGYxSE4zVGxvUkw4SHFWQVVvcU1WMDJXb0pEbzJNMndLR01n?oc=5": "2026-11-23T19:40:44+00:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wbWk3SWxMdUk4Q0ZKdGFiWkxlOF9Td2dlbUdQeXoyOUQ4aTZvQ2U5VHZ3alg0TG90UTNIMGJidDE1Qmx2Q3Y0bUNnQ2xPa05wdnpQVHRPQzRxUjEzRmJKc0kyYzYtVl9TdFIxYk930gFsQVVfeXFMUDEtNUZYY2FPSW51T1FwdTBXRmhfdi1DckhwY3kxa2lUNzhNZXJramY5dm1VaExMWEVWR3NBTjU5SXJmeWwtVHpwUVdDX3R0blNZVG1oT3BSbmRyLU82cF9WNlgzblBGRldhQVky?oc=5": "2026-11-23T19:40:44+00:00",
@@ -416,18 +410,24 @@
     "https://hamiltonmusical.clipservice.co.kr/Tickets/Korea": "2027-01-01T02:14:42+00:00",
     "https://blog.naver.com/coleslawstudio/224538932008": "2027-01-01T09:46:59+00:00",
     "https://blog.naver.com/4u_barre/224539394146": "2027-01-01T09:46:59+00:00",
-    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%ED%8B%B0%EC%BC%93+%EC%98%A4%ED%94%88%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22show%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=367D00D9B3CD8D0FEE150FC3B833223888E9&serviceType=CLIP": "2027-01-01T09:46:59+00:00"
+    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%ED%8B%B0%EC%BC%93+%EC%98%A4%ED%94%88%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22show%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=367D00D9B3CD8D0FEE150FC3B833223888E9&serviceType=CLIP": "2027-01-01T09:46:59+00:00",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SUUEtSUhyazh5YjVScjQ1WFFiQWtuWVdpU3l0cjdHUGhNUk1rNmpJX3FDTkNCWjh6cnp6c2pGRmlSVXNfOEhseWxJdw?oc=5": "2027-01-01T17:45:53+00:00",
+    "https://blog.naver.com/gksmfakal/224539858352": "2027-01-01T17:45:53+00:00",
+    "https://blog.naver.com/lute26/224539790155": "2027-01-01T17:45:53+00:00",
+    "https://blog.naver.com/oneulnoteglobal/224539922782": "2027-01-01T17:45:53+00:00",
+    "https://blog.naver.com/qkrtlgus48/224539807309": "2027-01-01T17:45:53+00:00",
+    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%ED%8B%B0%EC%BC%93+%EC%98%A4%ED%94%88%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22show%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2027-01-01T17:45:53+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
       "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈, 일정과 관람 조건 정리",
+      "[오늘 2차 티켓 오픈 ] 뮤지컬 해밀턴 내한공연 (세종문화회관 대극장)",
+      "뮤지컬 해밀턴 내한공연 서울 2차 티켓 오픈 ｜예매처별 좌석배치도·가격·MD 굿즈",
       "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내",
-      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지",
-      "해밀턴 2차 티켓오픈 12월 30일 14시｜23회차·예매처마다 다른 취소 수수료",
-      "해밀턴 2차 티켓오픈 12월 30일 오후 2시, VIP석 22만 원"
+      "뮤지컬 해밀턴 내한공연 서울 2차 예매 시작｜12월 30일 오후 2시 티켓오픈 ·가격·공연 일정 총정리"
     ],
-    "checked_at": "2027-01-01T09:46:59.309667+00:00"
+    "checked_at": "2027-01-01T17:45:53.937617+00:00"
   },
   "consecutive_failures": 0
 }
