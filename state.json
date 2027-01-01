@@ -1,26 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2026-12-31T16:15:20+00:00",
-  "last_success_at": "2026-12-31T16:15:20+00:00",
+  "last_check_at": "2027-01-01T02:14:42+00:00",
+  "last_success_at": "2027-01-01T02:14:42+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2026-12-31T01:23:17+00:00",
+  "last_digest_at": "2027-01-01T02:14:42+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2026-12-31T01:23:17+00:00"
+    "on_sale": "2027-01-01T02:14:42+00:00"
   },
   "stats": {
-    "runs": 142,
+    "runs": 143,
     "digests": 1,
-    "alerts": 44,
+    "alerts": 45,
     "failures": 0
   },
   "seen": {
-    "https://blog.naver.com/miinn8/224485744053": "2026-11-21T12:33:49+00:00",
-    "https://blog.naver.com/zhzh171017/224485106709": "2026-11-21T12:33:49+00:00",
-    "https://blog.naver.com/zoe321/224473517587": "2026-11-21T12:33:49+00:00",
-    "https://blog.naver.com/todaystarnote/224485909376": "2026-11-21T19:42:29+00:00",
     "https://blog.naver.com/mobolnam/224486229611": "2026-11-21T19:42:29+00:00",
     "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%EC%98%88%EB%A7%A4%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%5D%2C%22now%22%3A%220%22%7D&recType=CLIP_SEARCH&seedMediaId=70EAC8A1FC51A76C7C18EAEEFB71A5BD30BF&serviceType=CLIP": "2026-11-22T12:09:41+00:00",
     "https://blog.naver.com/nomadist_2/224487286415": "2026-11-22T12:09:41+00:00",
@@ -416,18 +412,22 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wR0xEcGtpdmRJX3djdmU3eE5reEtuWVJHdE51d1RGb0tndk0wXy1NRGhQQTl1T2JsUGluczZkR2padVpUZ1cxX0lsbV8yR1BQSVdqaXF3?oc=5": "2026-12-31T16:15:20+00:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rT1RacXR4SzBmNC1zeU9mX1hCNjlKYThfZUdzVXNTSFB4RkZib0xyVkNVcjNYZU5aNm5aRU5mUXpHTEpUaU5aNXJXV1pxT3hpM01keUNOaE0?oc=5": "2026-12-31T16:15:20+00:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ia3k0Z2k1Szd6MmlZdlNOaVFtMHFDTDk0cmxTYTIxaWxQQUEzZEJYWGZ2RHVLSWtaYmNBbTViVU0yVV91dENwNzRBb1lMSkFGemVFWnBMWGs?oc=5": "2026-12-31T16:15:20+00:00",
-    "https://blog.naver.com/trivial-0602/224538793928": "2026-12-31T16:15:20+00:00"
+    "https://blog.naver.com/trivial-0602/224538793928": "2026-12-31T16:15:20+00:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE43dm9ocUlGY1R3U3c5UV8yNnlkNWtUbnFTVVdBZElSa2V0TENlLWJoalgtckhmRWJBZ21HTGlDUkdwRDNUSldBbTNrUjJVd1BRTHVQTmRnTDk5UFFZa3hIeHRTdG84a280MTVXcWVyazRwZWtQWEE?oc=5": "2027-01-01T02:14:42+00:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE83T3NUQjVmc0thNmE5aGRYR1dWd1lTZVFfUmM5MVp3U0V0Mm9LWTNoTEl4X2hPSVpsdzlzdks5aFplczU2bGNndHUtRTNIQk4xMTNxZ2xwNzkxck4tRWY0bTloX3h0Z2hneDQtdTA5Zm02WElzTXfSAWZBVV95cUxOZWpQNGI3YnlUMlM4TmpxU0d4QmxUY2p3MEVVWVV1Z2VnenhSVm9ZNTVMTjFMRXJTVWk1eGUwUE9EMERaQjFEX19SQ3ZTSzRlcUhhcVhicHF2V2ZLeXpUUTJYM3czTXc?oc=5": "2027-01-01T02:14:42+00:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CdE5ua1hUYnpDbldfX1U4dkxuX0FycWJmaWhnOFVpNTAxcF9LZjVyRl9fM1I1cXRDZjBQZWVRMzRQYV9FZVlVMGtoeFZaZ2FteDY4Rnl3NUhlZw?oc=5": "2027-01-01T02:14:42+00:00",
+    "https://hamiltonmusical.clipservice.co.kr/Tickets/Korea": "2027-01-01T02:14:42+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
       "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈, 일정과 관람 조건 정리",
-      "[오늘 2차 티켓 오픈 ] 뮤지컬 해밀턴 내한공연 (세종문화회관 대극장)",
-      "뮤지컬 해밀턴 내한공연 서울 2차 티켓 오픈 ｜예매처별 좌석배치도·가격·MD 굿즈",
-      "뮤지컬 해밀턴 서울 내한 2차 티켓오픈 좌석배치도",
-      "뮤지컬 해밀턴 서울 티켓 오픈 2차 일정 세종문화회관 좌석 가격"
+      "뮤지컬 해밀턴 서울 티켓 오픈 2차 일정 세종문화회관 좌석 가격",
+      "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내",
+      "뮤지컬 '해밀턴' 서울 2차 티켓 오픈 30일 오후 2시…2월 11일~3월 1일 - 유스연합",
+      "뮤지컬 '해밀턴', 폭발적 반응 속 30일 서울 티켓 오픈 - bnt뉴스"
     ],
-    "checked_at": "2026-12-31T16:15:20.826098+00:00"
+    "checked_at": "2027-01-01T02:14:42.277344+00:00"
   },
   "consecutive_failures": 0
 }
