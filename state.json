@@ -1,29 +1,22 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2027-01-01T17:45:53+00:00",
-  "last_success_at": "2027-01-01T17:45:53+00:00",
+  "last_check_at": "2027-01-02T02:58:00+00:00",
+  "last_success_at": "2027-01-02T02:58:00+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
-  "last_digest_at": "2027-01-01T02:14:42+00:00",
+  "last_digest_at": "2027-01-02T02:58:00+00:00",
   "last_alert_at": {
     "announced": "2026-11-01T13:50:07+00:00",
-    "on_sale": "2027-01-01T02:14:42+00:00"
+    "on_sale": "2027-01-02T02:58:00+00:00"
   },
   "stats": {
-    "runs": 145,
+    "runs": 146,
     "digests": 1,
-    "alerts": 45,
+    "alerts": 46,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRHRhREprajNtSnBsVWVFSnJ1UndEMFNnTzhlR3ZHWlRUak12QlByTWZVbHM1Z01aVjdSZXhsME5kX29CZVMyZk9JSUhNbkQ2cGF0bG5RcldfWDI3OEstejJSc25rbzEya0Rv0gFrQVVfeXFMTUhEdGFESmtqM21KcGxVZUVKcnVSd0QwU2dPOGVHdkdaVFRqTXZCUHJNZlVsczVnTVpWN1JleGwwTmRfb0JlUzJmT0lJSE1uRDZwYXRsblFyV19YMjc4Sy16MlJzbmtvMTJrRG8?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdWdRSURLWG5lempmV2w4Ym9ubVVQUldHTDV2Zmp4YVU0S0lkQ0tTTTFObGw4ZF9NN1BoVzBBM1FSZm5yMFkxdFBRUGYxSE4zVGxvUkw4SHFWQVVvcU1WMDJXb0pEbzJNMndLR01n?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wbWk3SWxMdUk4Q0ZKdGFiWkxlOF9Td2dlbUdQeXoyOUQ4aTZvQ2U5VHZ3alg0TG90UTNIMGJidDE1Qmx2Q3Y0bUNnQ2xPa05wdnpQVHRPQzRxUjEzRmJKc0kyYzYtVl9TdFIxYk930gFsQVVfeXFMUDEtNUZYY2FPSW51T1FwdTBXRmhfdi1DckhwY3kxa2lUNzhNZXJramY5dm1VaExMWEVWR3NBTjU5SXJmeWwtVHpwUVdDX3R0blNZVG1oT3BSbmRyLU82cF9WNlgzblBGRldhQVky?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zV2RsY253VTVHbzU3SU9CT180Q05NYWtQSUhGQ29hdUtsZC1IZmRXd0FKZW1mZUtFNmJKajhVcUxXQ2ZxNWtQSVVtNEgtY3BxTHR2bERBSmZRN3ducndvWnlNbEVBZw?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSjNQMTNfS2pCX1ZtVG9NclZoYW82TDlBUUE5NURDb2JyS1lfRjBmV01mUFBZWm5BS3FqOXlHXzd0aWlENVZVcW1VdzVXTll0Y1Jmdg?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uN1ZIb0hBbVdRZE5iY3lXSzZHLUFPbWJsQUlxNGFXNXdTZkMyMTRWaExGNmEybUxRVGpiTGMzWEJ6eG5JN2NKYjBsd2xybjYyNmlnWE5idGZCeDc2ZDFPVNIBYEFVX3lxTE5uN1ZIb0hBbVdRZE5iY3lXSzZHLUFPbWJsQUlxNGFXNXdTZkMyMTRWaExGNmEybUxRVGpiTGMzWEJ6eG5JN2NKYjBsd2xybjYyNmlnWE5idGZCeDc2ZDFPVA?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meWt3d0Y1NndueE91eFg5cGxndWg2MHZQeGFsbWZXNVIxaFpnNnZ5cjRXb29sTlFlU1MxVDR4Wnd1WmM0N3NOLTJDVzdBY0JjZVl1Y0Rhbkg2dnVOb0h5SXBVNHpNU00yX3REMXp5OFN1VDNuV1HSAWZBVV95cUxNODNVUndFdzd0bmRmNGFQWDlzbnY0dXBTRG94UVpUcnJ4YjVoc3RNMS11RWV6THNFRzJFMXo0QzNtcFl5anhiZ2sxLUVwdk10SzNEcE5FeC14R1llVzVJRDhCWUt4aEE?oc=5": "2026-11-23T19:40:44+00:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUakwzaHBZRHljd3FfeUpDMGFmQkxnMUFLNUdFZVN5cU1aOHRLQWhKUWR0ZTlMdTNmN093Z3N5S0tTZk5KQ2pMUTZwMy0wNG1fMUExLVhzM3lwZHkybkhVa3lwMk95SFUw?oc=5": "2026-11-23T19:40:44+00:00",
     "https://blog.naver.com/rebirtharmy/224488563900": "2026-11-23T19:40:44+00:00",
     "https://blog.naver.com/424242_/224488404739": "2026-11-23T19:40:44+00:00",
@@ -416,18 +409,25 @@
     "https://blog.naver.com/lute26/224539790155": "2027-01-01T17:45:53+00:00",
     "https://blog.naver.com/oneulnoteglobal/224539922782": "2027-01-01T17:45:53+00:00",
     "https://blog.naver.com/qkrtlgus48/224539807309": "2027-01-01T17:45:53+00:00",
-    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%ED%8B%B0%EC%BC%93+%EC%98%A4%ED%94%88%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22show%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2027-01-01T17:45:53+00:00"
+    "https://m.naver.com/shorts/?mediaType=VOD&recId=%7B%22query%22%3A%22%ED%95%B4%EB%B0%80%ED%84%B4+%ED%8B%B0%EC%BC%93+%EC%98%A4%ED%94%88%22%2C%22seedIndex%22%3A%222%22%2C%22type%22%3A%22ALL%22%2C%22order%22%3A%22RELATED%22%2C%22filter%22%3A%5B%22LOW_QUALITY_LEVEL_3%22%2C%22NXOPEN_0%22%2C%22IS_SUSPECTED_DUPLICATE_1%22%5D%2C%22theme%22%3A%22show%22%2C%22now%22%3A%220%22%2C%22clipLongform%22%3A%221%22%2C%22shortform%22%3A%22exist%3A0%3A1%3A2%22%7D&recType=CLIP_SEARCH&seedMediaId=4FB0EB081E89D81133AA024E838C909D014C&serviceType=CLIP": "2027-01-01T17:45:53+00:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95UnBsbHR2a29UWk5GbXQ2azBtLXZqZjlfMDBjNVV0QVJMSDBXVHNQWjhxcFIyM2JmX2o2OWpRektaVFlOekIwa0ZrMlpuSUhvOTIzdzI1Qm1ESXFfSzFBemxCazNkb0JB?oc=5": "2027-01-02T02:58:00+00:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGptb1hOTmQzZ180QUs4WTdPSzFUSjJ1QWY0SkxvV3RjSW0tWFYyV2d1LVBNazRnYW9BMGRRekQ3M0J3RnY1VDBkVE15eUtNQ2hCa2JSZ25QVzjSAWBBVV95cUxOSU56X0EzNFlQS09VakFoZmxzQ25qLWk4NkxnMV9kbDlZVmZuUlZwcVZwUWprOW0wbmhPdjJZMlJzOUNZXzZlYWg1dVJQX2NNa1hkOEttNExfZHRkeGtMWVk?oc=5": "2027-01-02T02:58:00+00:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTDFRTFFIWG0zSUg2U04xTkR6NEZmMl8yZHVBSVpwUWR2V0t0R250ZHNINnZTcGc5UVFiOFB0M0FZSmMxVEMxdW5jRVVaUFVoT2w4aFQ5RWliSXZCQk9BNW03c09LS2ltS195bGpnVQ?oc=5": "2027-01-02T02:58:00+00:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtRVFfNU90bTJrVWs2Zm83RnAwTmlIUlJManpJU2FidnBCejlwQXZZazNvV1pmY1U1WjF4a3JjOWJDSlZZN2tlZnp2dnpNQ1hQMG10WnlhZkNqWkJfVUdPVFhSSk1GRnBm?oc=5": "2027-01-02T02:58:00+00:00",
+    "https://blog.naver.com/nomadho/224539086301": "2027-01-02T02:58:00+00:00",
+    "https://blog.naver.com/homihooni/224540045580": "2027-01-02T02:58:00+00:00",
+    "https://blog.naver.com/ming03_03/224540192895": "2027-01-02T02:58:00+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈, 일정과 관람 조건 정리",
+      "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈 , 일정과 관람 조건 정리",
       "[오늘 2차 티켓 오픈 ] 뮤지컬 해밀턴 내한공연 (세종문화회관 대극장)",
       "뮤지컬 해밀턴 내한공연 서울 2차 티켓 오픈 ｜예매처별 좌석배치도·가격·MD 굿즈",
       "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내",
-      "뮤지컬 해밀턴 내한공연 서울 2차 예매 시작｜12월 30일 오후 2시 티켓오픈 ·가격·공연 일정 총정리"
+      "1월 뮤지컬 추천, 해밀턴 서울 티켓오픈 12.30(수) 14:00·모차르트·우영우·클래식·워더링하이츠 일...."
     ],
-    "checked_at": "2027-01-01T17:45:53.937617+00:00"
+    "checked_at": "2027-01-02T02:58:00.236230+00:00"
   },
   "consecutive_failures": 0
 }
