@@ -1,8 +1,8 @@
 {
   "version": 1,
   "created_at": "2026-10-25T11:24:47+00:00",
-  "last_check_at": "2027-01-02T02:58:00+00:00",
-  "last_success_at": "2027-01-02T02:58:00+00:00",
+  "last_check_at": "2027-01-02T09:51:40+00:00",
+  "last_success_at": "2027-01-02T09:51:40+00:00",
   "last_status": "on_sale",
   "status_since": "2026-11-04T01:18:49+00:00",
   "last_digest_at": "2027-01-02T02:58:00+00:00",
@@ -11,14 +11,12 @@
     "on_sale": "2027-01-02T02:58:00+00:00"
   },
   "stats": {
-    "runs": 146,
+    "runs": 147,
     "digests": 1,
     "alerts": 46,
     "failures": 0
   },
   "seen": {
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUakwzaHBZRHljd3FfeUpDMGFmQkxnMUFLNUdFZVN5cU1aOHRLQWhKUWR0ZTlMdTNmN093Z3N5S0tTZk5KQ2pMUTZwMy0wNG1fMUExLVhzM3lwZHkybkhVa3lwMk95SFUw?oc=5": "2026-11-23T19:40:44+00:00",
-    "https://blog.naver.com/rebirtharmy/224488563900": "2026-11-23T19:40:44+00:00",
     "https://blog.naver.com/424242_/224488404739": "2026-11-23T19:40:44+00:00",
     "https://www.etoday.co.kr/news/view/2651801": "2026-11-23T19:40:44+00:00",
     "https://ent.sbs.co.kr/news/article.do?article_id=E10010325044&plink=ORI&cooper=NAVER": "2026-11-23T19:40:44+00:00",
@@ -416,18 +414,20 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtRVFfNU90bTJrVWs2Zm83RnAwTmlIUlJManpJU2FidnBCejlwQXZZazNvV1pmY1U1WjF4a3JjOWJDSlZZN2tlZnp2dnpNQ1hQMG10WnlhZkNqWkJfVUdPVFhSSk1GRnBm?oc=5": "2027-01-02T02:58:00+00:00",
     "https://blog.naver.com/nomadho/224539086301": "2027-01-02T02:58:00+00:00",
     "https://blog.naver.com/homihooni/224540045580": "2027-01-02T02:58:00+00:00",
-    "https://blog.naver.com/ming03_03/224540192895": "2027-01-02T02:58:00+00:00"
+    "https://blog.naver.com/ming03_03/224540192895": "2027-01-02T02:58:00+00:00",
+    "https://blog.naver.com/jspark1974/224540654430": "2027-01-02T09:51:40+00:00",
+    "https://blog.naver.com/sezzang6248/224540494273": "2027-01-02T09:51:40+00:00"
   },
   "last_snapshot": {
     "status": "on_sale",
     "top_titles": [
-      "뮤지컬 〈 해밀턴 〉 서울 2차 티켓 오픈 , 일정과 관람 조건 정리",
-      "[오늘 2차 티켓 오픈 ] 뮤지컬 해밀턴 내한공연 (세종문화회관 대극장)",
       "뮤지컬 해밀턴 내한공연 서울 2차 티켓 오픈 ｜예매처별 좌석배치도·가격·MD 굿즈",
       "뮤지컬 <해밀턴> 내한공연–서울 2차 티켓오픈 안내",
-      "1월 뮤지컬 추천, 해밀턴 서울 티켓오픈 12.30(수) 14:00·모차르트·우영우·클래식·워더링하이츠 일...."
+      "뮤지컬 해밀턴 내한공연 서울 2차 예매 시작｜12월 30일 오후 2시 티켓오픈 ·가격·공연 일정 총정리",
+      "뮤지컬 해밀턴 서울 내한 2차 티켓오픈 좌석배치도",
+      "뮤지컬 해밀턴 2차 티켓오픈 12월 30일, 이번에는 2월 11일부터 3월 1일까지"
     ],
-    "checked_at": "2027-01-02T02:58:00.236230+00:00"
+    "checked_at": "2027-01-02T09:51:40.894875+00:00"
   },
   "consecutive_failures": 0
 }
